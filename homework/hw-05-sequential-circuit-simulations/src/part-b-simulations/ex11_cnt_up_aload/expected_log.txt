@@ -1,0 +1,17 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 11 | 8-bit up counter with async load
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs        | gate / dataflow / behavioral | check
+  11 ns | aload=1 d=a0 | q_gate=a0 q_df=a0 q_bh=a0 |            ALOAD
+  31 ns | aload=0 d=a0 | q_gate=a1 q_df=a1 q_bh=a1 |              CNT
+  51 ns | aload=0 d=a0 | q_gate=a2 q_df=a2 q_bh=a2 |              CNT
+  71 ns | aload=0 d=a0 | q_gate=a3 q_df=a3 q_bh=a3 |              CNT
+  91 ns | aload=0 d=a0 | q_gate=a4 q_df=a4 q_bh=a4 |              CNT
+ 111 ns | aload=0 d=65 | q_gate=a5 q_df=a5 q_bh=a5 |             PERS
+ 131 ns | aload=0 d=cb | q_gate=a6 q_df=a6 q_bh=a6 |             PERS
+ 151 ns | aload=1 d=7a | q_gate=7a q_df=7a q_bh=7a |             PERS
+ 171 ns | aload=0 d=bc | q_gate=7b q_df=7b q_bh=7b |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 11: 0 mismatches -> PASS
+testbench.sv:60: $finish called at 172 (1ns)

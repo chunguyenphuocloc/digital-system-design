@@ -1,0 +1,15 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 39 | Combinational 8x4 multiplier
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs   | gate / dataflow / behavioral   | check
+  11 ns | a=00 b=0 | res_gate=000 res_df=000 res_bh=000 |             ZERO
+  22 ns | a=12 b=3 | res_gate=036 res_df=036 res_bh=036 |             MUL1
+  33 ns | a=ff b=f | res_gate=ef1 res_df=ef1 res_bh=ef1 |              MAX
+  44 ns | a=65 b=4 | res_gate=194 res_df=194 res_bh=194 |             PERS
+  55 ns | a=cb b=f | res_gate=be5 res_df=be5 res_bh=be5 |             PERS
+  66 ns | a=7a b=0 | res_gate=000 res_df=000 res_bh=000 |             PERS
+  77 ns | a=bc b=c | res_gate=8d0 res_df=8d0 res_bh=8d0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 39: 0 mismatches -> PASS
+testbench.sv:55: $finish called at 78 (1ns)

@@ -1,0 +1,17 @@
+Directed test: 6 steps UP, 2 steps HOLD, 6 steps DOWN
+  UP   step 0: q = 01 (ref = 01)
+  UP   step 1: q = 11 (ref = 11)
+  UP   step 2: q = 10 (ref = 10)
+  UP   step 3: q = 00 (ref = 00)
+  UP   step 4: q = 01 (ref = 01)
+  UP   step 5: q = 11 (ref = 11)
+  HOLD step 0: q = 11 (ref = 11)
+  HOLD step 1: q = 11 (ref = 11)
+  DOWN step 0: q = 01 (ref = 01)
+  DOWN step 1: q = 00 (ref = 00)
+  DOWN step 2: q = 10 (ref = 10)
+  DOWN step 3: q = 11 (ref = 11)
+  DOWN step 4: q = 01 (ref = 01)
+  DOWN step 5: q = 00 (ref = 00)
+F02 tb_gray2: 214 steps checked (all arrows + Hamming=1), 0 errors -> *** PASS ***
+tb_gray2.v:67: $finish called at 2146000 (1ps)

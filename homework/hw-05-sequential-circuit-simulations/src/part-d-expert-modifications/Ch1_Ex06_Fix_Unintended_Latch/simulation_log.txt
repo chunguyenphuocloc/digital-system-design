@@ -1,0 +1,5 @@
+=== Part D Ch1 Ex06: Fix Unintended Latch (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=11 | g=1 d=1 | q_comb=1 q_reg=1
+t=31 | g=0 d=1 | q_comb=0 (returns to 0) q_reg=1 (holds 1)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch1_Ex06: 0 mismatches -> PASS
+Ch1_Ex06_Fix_Unintended_Latch.sv:39: $finish called at 31 (1ns)

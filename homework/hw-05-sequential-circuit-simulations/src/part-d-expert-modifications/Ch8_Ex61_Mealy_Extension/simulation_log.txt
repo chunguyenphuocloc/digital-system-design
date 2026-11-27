@@ -1,0 +1,6 @@
+=== Part D Ch8 Ex61: Mealy Output & x2 Hold Extension (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=15 (mid-cycle in s1, x1->1) | mealy_o=1 (instant!) outp=1
+t=71 (in s4 with x2=1)        | state=11 (held in s4!)
+t=91 (in s4 with x2=0)        | state=00 (returned to s1!)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch8_Ex61: 0 mismatches -> PASS
+Ch8_Ex61_Mealy_Extension.sv:59: $finish called at 91 (1ns)

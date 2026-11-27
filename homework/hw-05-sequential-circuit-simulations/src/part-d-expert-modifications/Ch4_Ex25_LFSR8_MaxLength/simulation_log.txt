@@ -1,0 +1,12 @@
+=== Part D Ch4 Ex25: 8-bit Maximal-Length LFSR (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+step 001 | q = fe (11111110)
+step 002 | q = fc (11111100)
+step 003 | q = f8 (11111000)
+step 004 | q = f0 (11110000)
+step 005 | q = e1 (11100001)
+step 006 | q = c2 (11000010)
+step 007 | q = 85 (10000101)
+step 008 | q = 0b (00001011)
+step 255 | q = ff (11111111)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch4_Ex25: period=255 verified, 0 mismatches -> PASS
+Ch4_Ex25_LFSR8_MaxLength.sv:37: $finish called at 2556 (1ns)

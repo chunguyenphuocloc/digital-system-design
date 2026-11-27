@@ -1,0 +1,17 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 17 | 8-bit signed accumulator
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs           | gate / dataflow / behavioral | check
+  11 ns | clr=1 d=d(-3) | q_gate=00(0) q_df=00 q_bh=00 |              CLR
+  31 ns | clr=0 d=d(-3) | q_gate=fd(-3) q_df=fd q_bh=fd |            ACC-3
+  51 ns | clr=0 d=d(-3) | q_gate=fa(-6) q_df=fa q_bh=fa |            ACC-3
+  71 ns | clr=0 d=d(-3) | q_gate=f7(-9) q_df=f7 q_bh=f7 |            ACC-3
+  91 ns | clr=0 d=5(5) | q_gate=fc(-4) q_df=fc q_bh=fc |            ACC+5
+ 111 ns | clr=0 d=5(5) | q_gate=01(1) q_df=01 q_bh=01 |             PERS
+ 131 ns | clr=0 d=b(-5) | q_gate=fc(-4) q_df=fc q_bh=fc |             PERS
+ 151 ns | clr=0 d=a(-6) | q_gate=f6(-10) q_df=f6 q_bh=f6 |             PERS
+ 171 ns | clr=0 d=c(-4) | q_gate=f2(-14) q_df=f2 q_bh=f2 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 17: 0 mismatches -> PASS
+testbench.sv:60: $finish called at 172 (1ns)

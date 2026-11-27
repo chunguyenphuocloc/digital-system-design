@@ -1,0 +1,20 @@
+HW4 B2 -
+g1 g2a_n g2b_n a   | y_n[7:0]  result
+0  0  0  000  | 11111111  PASS
+0  0  1  000  | 11111111  PASS
+0  1  0  000  | 11111111  PASS
+0  1  1  000  | 11111111  PASS
+1  0  0  000  | 11111110  PASS
+1  0  0  001  | 11111101  PASS
+1  0  0  010  | 11111011  PASS
+1  0  0  011  | 11110111  PASS
+1  0  0  100  | 11101111  PASS
+1  0  0  101  | 11011111  PASS
+1  0  0  110  | 10111111  PASS
+1  0  0  111  | 01111111  PASS
+1  0  1  000  | 11111111  PASS
+1  1  0  000  | 11111111  PASS
+1  1  1  000  | 11111111  PASS
+checked 64 input combinations
+Errors = 0
+simulation finished @640ns

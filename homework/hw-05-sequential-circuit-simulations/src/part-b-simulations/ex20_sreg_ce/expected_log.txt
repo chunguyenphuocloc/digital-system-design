@@ -1,0 +1,14 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 20 | 8-bit SISO shift register with CE
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs    | gate / dataflow / behavioral | check
+ 151 ns | ce=1 si=1 | so_gate=1 so_df=1 so_bh=1 |            FULL1
+ 171 ns | ce=0 si=0 | so_gate=1 so_df=1 so_bh=1 |             HOLD
+ 191 ns | ce=0 si=1 | so_gate=1 so_df=1 so_bh=1 |             PERS
+ 211 ns | ce=1 si=1 | so_gate=1 so_df=1 so_bh=1 |             PERS
+ 231 ns | ce=1 si=0 | so_gate=1 so_df=1 so_bh=1 |             PERS
+ 251 ns | ce=0 si=0 | so_gate=1 so_df=1 so_bh=1 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 20: 0 mismatches -> PASS
+testbench.sv:59: $finish called at 252 (1ns)

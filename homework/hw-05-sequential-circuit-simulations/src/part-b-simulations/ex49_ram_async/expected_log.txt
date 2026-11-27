@@ -1,0 +1,15 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 49 | Single-port RAM 32x4 (Async Read)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs           | gate / dataflow / behavioral   | check
+  11 ns | we=1 addr=02 di=9 | dout_gate=9 dout_df=9 dout_bh=9 |              WR2
+  31 ns | we=1 addr=03 di=e | dout_gate=e dout_df=e dout_bh=e |              WR3
+  37 ns | we=0 addr=02 di=e | dout_gate=9 dout_df=9 dout_bh=9 |         ASYNCRD2
+  51 ns | we=1 addr=00 di=5 | dout_gate=5 dout_df=5 dout_bh=5 |             PERS
+  71 ns | we=1 addr=01 di=b | dout_gate=b dout_df=b dout_bh=b |             PERS
+  91 ns | we=1 addr=02 di=a | dout_gate=a dout_df=a dout_bh=a |             PERS
+ 111 ns | we=1 addr=03 di=c | dout_gate=c dout_df=c dout_bh=c |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 49: 0 mismatches -> PASS
+testbench.sv:62: $finish called at 112 (1ns)

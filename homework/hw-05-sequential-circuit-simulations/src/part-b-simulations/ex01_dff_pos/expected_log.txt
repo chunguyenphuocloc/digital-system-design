@@ -1,0 +1,18 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 1 | D flip-flop with synchronous set
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs  | gate / dataflow / behavioral | check
+  11 ns | s=0 d=0 | q_gate=0 q_df=0 q_bh=0 |               OK
+  31 ns | s=0 d=1 | q_gate=1 q_df=1 q_bh=1 |               OK
+  51 ns | s=0 d=0 | q_gate=0 q_df=0 q_bh=0 |               OK
+  71 ns | s=1 d=0 | q_gate=1 q_df=1 q_bh=1 |               OK
+  91 ns | s=0 d=0 | q_gate=0 q_df=0 q_bh=0 |               OK
+ 111 ns | s=1 d=1 | q_gate=1 q_df=1 q_bh=1 |               OK
+ 131 ns | s=0 d=1 | q_gate=1 q_df=1 q_bh=1 |             PERS
+ 151 ns | s=1 d=1 | q_gate=1 q_df=1 q_bh=1 |             PERS
+ 171 ns | s=1 d=0 | q_gate=1 q_df=1 q_bh=1 |             PERS
+ 191 ns | s=0 d=0 | q_gate=0 q_df=0 q_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 1: 0 mismatches -> PASS
+testbench.sv:61: $finish called at 192 (1ns)

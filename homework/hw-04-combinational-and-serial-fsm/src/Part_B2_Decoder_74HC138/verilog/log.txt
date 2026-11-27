@@ -1,0 +1,21 @@
+VCD info: dumpfile dump.vcd opened for output.
+HW4 B2 -
+g1 g2a_n g2b_n  a  | y_n[7:0]   result
+ 0    0     0    0  | 11111111  PASS
+ 0    0     1    0  | 11111111  PASS
+ 0    1     0    0  | 11111111  PASS
+ 0    1     1    0  | 11111111  PASS
+ 1    0     0    0  | 11111110  PASS
+ 1    0     0    1  | 11111101  PASS
+ 1    0     0    2  | 11111011  PASS
+ 1    0     0    3  | 11110111  PASS
+ 1    0     0    4  | 11101111  PASS
+ 1    0     0    5  | 11011111  PASS
+ 1    0     0    6  | 10111111  PASS
+ 1    0     0    7  | 01111111  PASS
+ 1    0     1    0  | 11111111  PASS
+ 1    1     0    0  | 11111111  PASS
+ 1    1     1    0  | 11111111  PASS
+checked 64 input combinations
+Errors = 0
+C:\Users\Hotbo\.gemini\antigravity\brain\1734ae11-e137-499c-9dfc-1992fc96b3bc\scratch\GITHUB_STAGING\digital-system-design\homework\hw-04-combinational-and-serial-fsm\src\Part_B2_Decoder_74HC138\verilog\testbench.sv:37: $finish called at 640000 (1ps)

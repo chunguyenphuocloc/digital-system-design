@@ -1,0 +1,17 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 6 | 1-bit level-sensitive D latch
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs  | gate / dataflow / behavioral | check
+  11 ns | g=1 d=0 | q_gate=0 q_df=0 q_bh=0 |          TRANSP0
+  22 ns | g=1 d=1 | q_gate=1 q_df=1 q_bh=1 |          TRANSP1
+  33 ns | g=0 d=0 | q_gate=1 q_df=1 q_bh=1 |            HOLD1
+  44 ns | g=0 d=1 | q_gate=1 q_df=1 q_bh=1 |            HOLD1
+  55 ns | g=1 d=0 | q_gate=0 q_df=0 q_bh=0 |          TRANSP0
+  66 ns | g=0 d=1 | q_gate=0 q_df=0 q_bh=0 |             PERS
+  77 ns | g=1 d=1 | q_gate=1 q_df=1 q_bh=1 |             PERS
+  88 ns | g=1 d=0 | q_gate=0 q_df=0 q_bh=0 |             PERS
+  99 ns | g=0 d=0 | q_gate=0 q_df=0 q_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 6: 0 mismatches -> PASS
+testbench.sv:57: $finish called at 100 (1ns)

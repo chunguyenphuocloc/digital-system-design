@@ -1,0 +1,5 @@
+[t = 91000 ns] Match #1 detected: state = s3, w = 1
+  [t = 171000 ns] Match #2 detected: state = s3, w = 1
+  [t = 251000 ns] Match #3 detected: state = s3, w = 1
+F01 tb_lecture: w became 1 at t=90ns, 170ns, 250ns (3 matches) -> *** PASS ***
+tb_lecture.v:43: $finish called at 302000 (1ps)

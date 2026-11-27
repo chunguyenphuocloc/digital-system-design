@@ -1,0 +1,5 @@
+=== Part D Ch6 Ex36: 8-bit Adder/Subtractor with Overflow (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+ADD: 100 + 50  -> res=-106 (0x96) co=0 v=1 (signed overflow!)
+SUB: 100 - 29  -> res=71 (0x47) co=1 v=0
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch6_Ex36: 0 mismatches -> PASS
+Ch6_Ex36_AddSub_Overflow.sv:39: $finish called at 10 (1ns)

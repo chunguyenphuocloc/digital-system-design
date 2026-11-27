@@ -1,0 +1,60 @@
+{
+  "e1": {
+    "fit_summary": "Fitter Status : Successful - Sat Nov 21 17:06:52 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e1_top_de10\nFamily : Cyclone V\nDevice : 5CSXFC6D6F31C6\nTiming Models : Final\nLogic utilization (in ALMs) : 89 / 41,910 ( < 1 % )\nTotal registers : 0\nTotal pins : 67 / 499 ( 13 % )\nTotal virtual pins : 0\nTotal block memory bits : 0 / 5,662,720 ( 0 % )\nTotal RAM Blocks : 0 / 553 ( 0 % )\nTotal DSP Blocks : 0 / 112 ( 0 % )\nTotal HSSI RX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA RX Deserializers : 0 / 9 ( 0 % )\nTotal HSSI TX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA TX Serializers : 0 / 9 ( 0 % )\nTotal PLLs : 0 / 15 ( 0 % )\nTotal DLLs : 0 / 4 ( 0 % )",
+    "map_summary": "Analysis & Synthesis Status : Successful - Sat Nov 21 17:06:16 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e1_top_de10\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 0\nTotal pins : 67\nTotal virtual pins : 0\nTotal block memory bits : 0\nTotal DSP Blocks : 0\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0",
+    "logic_utilization_in_alms": "89 / 41,910 ( < 1 % )",
+    "total_registers": "0",
+    "total_pins": "67 / 499 ( 13 % )",
+    "total_block_memory_bits": "0 / 5,662,720 ( 0 % )",
+    "total_ram_blocks": "0 / 553 ( 0 % )"
+  },
+  "e2": {
+    "fit_summary": "Fitter Status : Successful - Sat Nov 21 17:08:21 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e2_top_de10\nFamily : Cyclone V\nDevice : 5CSXFC6D6F31C6\nTiming Models : Final\nLogic utilization (in ALMs) : 15 / 41,910 ( < 1 % )\nTotal registers : 0\nTotal pins : 67 / 499 ( 13 % )\nTotal virtual pins : 0\nTotal block memory bits : 0 / 5,662,720 ( 0 % )\nTotal RAM Blocks : 0 / 553 ( 0 % )\nTotal DSP Blocks : 0 / 112 ( 0 % )\nTotal HSSI RX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA RX Deserializers : 0 / 9 ( 0 % )\nTotal HSSI TX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA TX Serializers : 0 / 9 ( 0 % )\nTotal PLLs : 0 / 15 ( 0 % )\nTotal DLLs : 0 / 4 ( 0 % )",
+    "map_summary": "Analysis & Synthesis Status : Successful - Sat Nov 21 17:07:53 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e2_top_de10\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 0\nTotal pins : 67\nTotal virtual pins : 0\nTotal block memory bits : 0\nTotal DSP Blocks : 0\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0",
+    "logic_utilization_in_alms": "15 / 41,910 ( < 1 % )",
+    "total_registers": "0",
+    "total_pins": "67 / 499 ( 13 % )",
+    "total_block_memory_bits": "0 / 5,662,720 ( 0 % )",
+    "total_ram_blocks": "0 / 553 ( 0 % )"
+  },
+  "e3": {
+    "fit_summary": "Fitter Status : Successful - Sat Nov 21 17:12:05 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e3_top_de10\nFamily : Cyclone V\nDevice : 5CSXFC6D6F31C6\nTiming Models : Final\nLogic utilization (in ALMs) : 1,966 / 41,910 ( 5 % )\nTotal registers : 3126\nTotal pins : 67 / 499 ( 13 % )\nTotal virtual pins : 0\nTotal block memory bits : 0 / 5,662,720 ( 0 % )\nTotal RAM Blocks : 0 / 553 ( 0 % )\nTotal DSP Blocks : 0 / 112 ( 0 % )\nTotal HSSI RX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA RX Deserializers : 0 / 9 ( 0 % )\nTotal HSSI TX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA TX Serializers : 0 / 9 ( 0 % )\nTotal PLLs : 0 / 15 ( 0 % )\nTotal DLLs : 0 / 4 ( 0 % )",
+    "map_summary": "Analysis & Synthesis Status : Successful - Sat Nov 21 17:08:49 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e3_top_de10\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 3124\nTotal pins : 67\nTotal virtual pins : 0\nTotal block memory bits : 0\nTotal DSP Blocks : 0\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0",
+    "logic_utilization_in_alms": "1,966 / 41,910 ( 5 % )",
+    "total_registers": "3126",
+    "total_pins": "67 / 499 ( 13 % )",
+    "total_block_memory_bits": "0 / 5,662,720 ( 0 % )",
+    "total_ram_blocks": "0 / 553 ( 0 % )",
+    "fmax_mhz": "57.54 MHz"
+  },
+  "e4": {
+    "fit_summary": "Fitter Status : Successful - Sat Nov 21 17:15:23 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e4_top_de10\nFamily : Cyclone V\nDevice : 5CSXFC6D6F31C6\nTiming Models : Final\nLogic utilization (in ALMs) : 1,334 / 41,910 ( 3 % )\nTotal registers : 2283\nTotal pins : 67 / 499 ( 13 % )\nTotal virtual pins : 0\nTotal block memory bits : 0 / 5,662,720 ( 0 % )\nTotal RAM Blocks : 0 / 553 ( 0 % )\nTotal DSP Blocks : 0 / 112 ( 0 % )\nTotal HSSI RX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA RX Deserializers : 0 / 9 ( 0 % )\nTotal HSSI TX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA TX Serializers : 0 / 9 ( 0 % )\nTotal PLLs : 0 / 15 ( 0 % )\nTotal DLLs : 0 / 4 ( 0 % )",
+    "map_summary": "Analysis & Synthesis Status : Successful - Sat Nov 21 17:12:37 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e4_top_de10\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 2273\nTotal pins : 67\nTotal virtual pins : 0\nTotal block memory bits : 0\nTotal DSP Blocks : 0\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0",
+    "logic_utilization_in_alms": "1,334 / 41,910 ( 3 % )",
+    "total_registers": "2283",
+    "total_pins": "67 / 499 ( 13 % )",
+    "total_block_memory_bits": "0 / 5,662,720 ( 0 % )",
+    "total_ram_blocks": "0 / 553 ( 0 % )",
+    "fmax_mhz": "67.29 MHz"
+  },
+  "e5": {
+    "fit_summary": "Fitter Status : Successful - Sat Nov 21 17:19:03 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e5_top_de10\nFamily : Cyclone V\nDevice : 5CSXFC6D6F31C6\nTiming Models : Final\nLogic utilization (in ALMs) : 1,851 / 41,910 ( 4 % )\nTotal registers : 2830\nTotal pins : 67 / 499 ( 13 % )\nTotal virtual pins : 0\nTotal block memory bits : 0 / 5,662,720 ( 0 % )\nTotal RAM Blocks : 0 / 553 ( 0 % )\nTotal DSP Blocks : 0 / 112 ( 0 % )\nTotal HSSI RX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA RX Deserializers : 0 / 9 ( 0 % )\nTotal HSSI TX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA TX Serializers : 0 / 9 ( 0 % )\nTotal PLLs : 0 / 15 ( 0 % )\nTotal DLLs : 0 / 4 ( 0 % )",
+    "map_summary": "Analysis & Synthesis Status : Successful - Sat Nov 21 17:15:54 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e5_top_de10\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 2820\nTotal pins : 67\nTotal virtual pins : 0\nTotal block memory bits : 0\nTotal DSP Blocks : 0\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0",
+    "logic_utilization_in_alms": "1,851 / 41,910 ( 4 % )",
+    "total_registers": "2830",
+    "total_pins": "67 / 499 ( 13 % )",
+    "total_block_memory_bits": "0 / 5,662,720 ( 0 % )",
+    "total_ram_blocks": "0 / 553 ( 0 % )",
+    "fmax_mhz": "59.26 MHz"
+  },
+  "e6": {
+    "fit_summary": "Fitter Status : Successful - Sat Nov 21 17:23:01 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e6_top_de10\nFamily : Cyclone V\nDevice : 5CSXFC6D6F31C6\nTiming Models : Final\nLogic utilization (in ALMs) : 2,230 / 41,910 ( 5 % )\nTotal registers : 3131\nTotal pins : 67 / 499 ( 13 % )\nTotal virtual pins : 0\nTotal block memory bits : 0 / 5,662,720 ( 0 % )\nTotal RAM Blocks : 0 / 553 ( 0 % )\nTotal DSP Blocks : 0 / 112 ( 0 % )\nTotal HSSI RX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA RX Deserializers : 0 / 9 ( 0 % )\nTotal HSSI TX PCSs : 0 / 9 ( 0 % )\nTotal HSSI PMA TX Serializers : 0 / 9 ( 0 % )\nTotal PLLs : 0 / 15 ( 0 % )\nTotal DLLs : 0 / 4 ( 0 % )",
+    "map_summary": "Analysis & Synthesis Status : Successful - Sat Nov 21 17:19:37 2026\nQuartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition\nRevision Name : lab5_de10\nTop-level Entity Name : lab5_e6_top_de10\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 3124\nTotal pins : 67\nTotal virtual pins : 0\nTotal block memory bits : 0\nTotal DSP Blocks : 0\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0",
+    "logic_utilization_in_alms": "2,230 / 41,910 ( 5 % )",
+    "total_registers": "3131",
+    "total_pins": "67 / 499 ( 13 % )",
+    "total_block_memory_bits": "0 / 5,662,720 ( 0 % )",
+    "total_ram_blocks": "0 / 553 ( 0 % )",
+    "fmax_mhz": "57.91 MHz"
+  }
+}

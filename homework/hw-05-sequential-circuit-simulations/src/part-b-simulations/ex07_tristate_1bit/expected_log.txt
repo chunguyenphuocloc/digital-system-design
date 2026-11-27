@@ -1,0 +1,16 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 7 | 1-bit tri-state buffer (bufif0)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs  | gate / dataflow / behavioral | check
+  11 ns | t=0 i=0 | o_gate=0 o_df=0 o_bh=0 |               OK
+  22 ns | t=0 i=1 | o_gate=1 o_df=1 o_bh=1 |               OK
+  33 ns | t=1 i=0 | o_gate=z o_df=z o_bh=z |               OK
+  44 ns | t=1 i=1 | o_gate=z o_df=z o_bh=z |               OK
+  55 ns | t=0 i=1 | o_gate=1 o_df=1 o_bh=1 |             PERS
+  66 ns | t=1 i=1 | o_gate=z o_df=z o_bh=z |             PERS
+  77 ns | t=1 i=0 | o_gate=z o_df=z o_bh=z |             PERS
+  88 ns | t=0 i=0 | o_gate=0 o_df=0 o_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 7: 0 mismatches -> PASS
+testbench.sv:54: $finish called at 89 (1ns)

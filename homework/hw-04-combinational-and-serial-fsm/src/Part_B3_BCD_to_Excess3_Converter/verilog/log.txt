@@ -1,0 +1,22 @@
+VCD info: dumpfile dump.vcd opened for output.
+HW4 B3 -
+ b   b3b2b1b0 | x(str df beh)        result
+ 0    0000   |  0011 0011 0011    exp 0011  PASS
+ 1    0001   |  0100 0100 0100    exp 0100  PASS
+ 2    0010   |  0101 0101 0101    exp 0101  PASS
+ 3    0011   |  0110 0110 0110    exp 0110  PASS
+ 4    0100   |  0111 0111 0111    exp 0111  PASS
+ 5    0101   |  1000 1000 1000    exp 1000  PASS
+ 6    0110   |  1001 1001 1001    exp 1001  PASS
+ 7    0111   |  1010 1010 1010    exp 1010  PASS
+ 8    1000   |  1011 1011 1011    exp 1011  PASS
+ 9    1001   |  1100 1100 1100    exp 1100  PASS
+10    1010   |  1101 1101 xxxx    don't care (not checked)
+11    1011   |  1110 1110 xxxx    don't care (not checked)
+12    1100   |  1111 1111 xxxx    don't care (not checked)
+13    1101   |  1000 1000 xxxx    don't care (not checked)
+14    1110   |  1001 1001 xxxx    don't care (not checked)
+15    1111   |  1010 1010 xxxx    don't care (not checked)
+checked 10 valid BCD digits
+Errors = 0
+C:\Users\Hotbo\.gemini\antigravity\brain\1734ae11-e137-499c-9dfc-1992fc96b3bc\scratch\GITHUB_STAGING\digital-system-design\homework\hw-04-combinational-and-serial-fsm\src\Part_B3_BCD_to_Excess3_Converter\verilog\testbench.sv:34: $finish called at 160000 (1ps)

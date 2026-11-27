@@ -1,0 +1,5 @@
+After 5 entries + 2 turn-backs: count=5, full=1 (exp count=5, full=1)
+  After 2 exits: count=3, full=0 (exp count=3, full=0)
+  After 30 random events: count=0 (ref=0), full=0
+F09 tb_car_park: All entries, exits, and turn-backs verified, 0 errors -> *** PASS ***
+tb_car_park.v:122: $finish called at 2946000 (1ps)

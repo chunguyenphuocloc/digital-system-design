@@ -1,0 +1,17 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 15 | 8-bit signed up counter
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | in    | gate / dataflow / behavioral | check
+  11 ns | clr=1 | q_gate=00(0) q_df=00 q_bh=00 |              CLR
+  31 ns | clr=0 | q_gate=01(1) q_df=01 q_bh=01 |              CNT
+  51 ns | clr=0 | q_gate=02(2) q_df=02 q_bh=02 |              CNT
+  71 ns | clr=0 | q_gate=03(3) q_df=03 q_bh=03 |              CNT
+  91 ns | clr=0 | q_gate=04(4) q_df=04 q_bh=04 |              CNT
+ 111 ns | clr=0 | q_gate=05(5) q_df=05 q_bh=05 |             PERS
+ 131 ns | clr=0 | q_gate=06(6) q_df=06 q_bh=06 |             PERS
+ 151 ns | clr=0 | q_gate=07(7) q_df=07 q_bh=07 |             PERS
+ 171 ns | clr=0 | q_gate=08(8) q_df=08 q_bh=08 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 15: 0 mismatches -> PASS
+testbench.sv:58: $finish called at 172 (1ns)

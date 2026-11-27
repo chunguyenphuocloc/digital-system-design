@@ -1,0 +1,6 @@
+=== Part D Ch5 Ex30: Priority Encoder with Valid Flag (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+sel=00000000 -> valid=0 code=000 (disambiguated zero input!)
+sel=10000000 -> valid=1 code=111 (bit 7 active!)
+sel=10000001 -> valid=1 code=000 (bit 0 highest priority!)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch5_Ex30: 0 mismatches -> PASS
+Ch5_Ex30_Prio_Enc_With_Valid.sv:42: $finish called at 15 (1ns)

@@ -1,0 +1,11 @@
+=== Part D Ch8 Ex60: Gray vs One-Hot Moore FSM (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=31 | x1=1 | Gray=01(outp=1) OneHot=0010(outp=1)
+t=51 | x1=1 | Gray=11(outp=0) OneHot=1000(outp=0)
+t=71 | x1=1 | Gray=00(outp=1) OneHot=0001(outp=1)
+t=91 | x1=1 | Gray=01(outp=1) OneHot=0010(outp=1)
+t=111 | x1=0 | Gray=11(outp=0) OneHot=1000(outp=0)
+t=131 | x1=0 | Gray=00(outp=1) OneHot=0001(outp=1)
+t=151 | x1=0 | Gray=10(outp=0) OneHot=0100(outp=0)
+t=171 | x1=0 | Gray=11(outp=0) OneHot=1000(outp=0)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch8_Ex60: 0 mismatches -> PASS
+Ch8_Ex60_Gray_And_OneHot_FSM.sv:64: $finish called at 171 (1ns)

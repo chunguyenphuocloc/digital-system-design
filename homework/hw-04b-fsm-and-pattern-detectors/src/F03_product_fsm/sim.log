@@ -1,0 +1,15 @@
+Directed trace (12 bits covering all 8 arrows):
+  din=1 | cnt1= 1 cnt0= 0 | state=10 z=1 (exp=1)
+  din=0 | cnt1= 1 cnt0= 1 | state=11 z=0 (exp=0)
+  din=0 | cnt1= 1 cnt0= 2 | state=10 z=1 (exp=1)
+  din=1 | cnt1= 2 cnt0= 2 | state=00 z=0 (exp=0)
+  din=1 | cnt1= 3 cnt0= 2 | state=10 z=1 (exp=1)
+  din=0 | cnt1= 3 cnt0= 3 | state=11 z=0 (exp=0)
+  din=1 | cnt1= 4 cnt0= 3 | state=01 z=0 (exp=0)
+  din=0 | cnt1= 4 cnt0= 4 | state=00 z=0 (exp=0)
+  din=0 | cnt1= 4 cnt0= 5 | state=01 z=0 (exp=0)
+  din=0 | cnt1= 4 cnt0= 6 | state=00 z=0 (exp=0)
+  din=1 | cnt1= 5 cnt0= 6 | state=10 z=1 (exp=1)
+  din=1 | cnt1= 6 cnt0= 6 | state=00 z=0 (exp=0)
+F03 tb_odd1_even0: 512 bits checked, 0 errors -> *** PASS ***
+tb_odd1_even0.v:51: $finish called at 5126000 (1ps)

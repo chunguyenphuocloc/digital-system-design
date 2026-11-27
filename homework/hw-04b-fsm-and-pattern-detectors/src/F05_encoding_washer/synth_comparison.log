@@ -1,0 +1,37 @@
+=== 4-Input LUT & Flip-Flop Comparison ===
+1. User-Encoded (Strict 3-bit Binary vs 5-bit One-Hot):
+   - washer_bin    : 3 Flip-Flops, 9 4-input LUTs
+   - washer_onehot : 5 Flip-Flops, 8 4-input LUTs (valve_in and spin require 0 LUTs)
+
+2. Quartus Prime Cyclone IV E (EP4CE115F29C7) Synthesis Summary:
+--- washer_bin ---
+Analysis & Synthesis Status : Successful - Sat Nov 21 18:17:25 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : washer_bin
+Top-level Entity Name : washer_bin
+Family : Cyclone IV E
+Total logic elements : 13
+    Total combinational functions : 13
+    Dedicated logic registers : 5
+Total registers : 5
+Total pins : 11
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+
+--- washer_onehot ---
+Analysis & Synthesis Status : Successful - Sat Nov 21 18:17:35 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : washer_onehot
+Top-level Entity Name : washer_onehot
+Family : Cyclone IV E
+Total logic elements : 15
+    Total combinational functions : 15
+    Dedicated logic registers : 5
+Total registers : 5
+Total pins : 11
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

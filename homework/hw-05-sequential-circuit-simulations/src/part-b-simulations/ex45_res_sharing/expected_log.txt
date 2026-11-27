@@ -1,0 +1,14 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 45 | Resource sharing (MUX + single adder)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs              | gate / dataflow / behavioral | check
+  11 ns | op=0 a=10 b=25 c=40 | res_gate=50 res_df=50 res_bh=50 |            ADD_C
+  22 ns | op=1 a=10 b=25 c=40 | res_gate=35 res_df=35 res_bh=35 |            ADD_B
+  33 ns | op=0 a=d2 b=84 c=65 | res_gate=37 res_df=37 res_bh=37 |             PERS
+  44 ns | op=1 a=db b=0f c=cb | res_gate=ea res_df=ea res_bh=ea |             PERS
+  55 ns | op=1 a=00 b=80 c=7a | res_gate=80 res_df=80 res_bh=80 |             PERS
+  66 ns | op=0 a=34 b=4c c=bc | res_gate=f0 res_df=f0 res_bh=f0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 45: 0 mismatches -> PASS
+testbench.sv:55: $finish called at 67 (1ns)

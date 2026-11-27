@@ -1,0 +1,16 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 32 | 8-bit logical left barrel shifter
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs      | gate / dataflow / behavioral | check
+  11 ns | sel=00 di=a5 | so_gate=a5 so_df=a5 so_bh=a5 |             SHFT
+  22 ns | sel=01 di=a5 | so_gate=4a so_df=4a so_bh=4a |             SHFT
+  33 ns | sel=10 di=a5 | so_gate=94 so_df=94 so_bh=94 |             SHFT
+  44 ns | sel=11 di=a5 | so_gate=28 so_df=28 so_bh=28 |             SHFT
+  55 ns | sel=00 di=65 | so_gate=65 so_df=65 so_bh=65 |             PERS
+  66 ns | sel=11 di=cb | so_gate=58 so_df=58 so_bh=58 |             PERS
+  77 ns | sel=00 di=7a | so_gate=7a so_df=7a so_bh=7a |             PERS
+  88 ns | sel=00 di=bc | so_gate=bc so_df=bc so_bh=bc |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 32: 0 mismatches -> PASS
+testbench.sv:54: $finish called at 89 (1ns)

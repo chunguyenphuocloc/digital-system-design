@@ -1,0 +1,14 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 35 | 8-bit unsigned adder with carry-out
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs    | gate / dataflow / behavioral       | check
+  11 ns | a=40 b=50 | co=0 sum_gate=90 sum_df=90 sum_bh=90 |             NOCO
+  22 ns | a=f0 b=20 | co=1 sum_gate=10 sum_df=10 sum_bh=10 |             COUT
+  33 ns | a=84 b=65 | co=0 sum_gate=e9 sum_df=e9 sum_bh=e9 |             PERS
+  44 ns | a=0f b=cb | co=0 sum_gate=da sum_df=da sum_bh=da |             PERS
+  55 ns | a=80 b=7a | co=0 sum_gate=fa sum_df=fa sum_bh=fa |             PERS
+  66 ns | a=4c b=bc | co=1 sum_gate=08 sum_df=08 sum_bh=08 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 35: 0 mismatches -> PASS
+testbench.sv:54: $finish called at 67 (1ns)

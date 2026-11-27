@@ -1,0 +1,16 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 5 | 8-bit register with clock enable
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs            | gate / dataflow / behavioral | check
+  11 ns | clr=1 ce=0 d=a5 | q_gate=00 q_df=00 q_bh=00 |               OK
+  31 ns | clr=0 ce=1 d=a5 | q_gate=a5 q_df=a5 q_bh=a5 |               OK
+  51 ns | clr=0 ce=0 d=3c | q_gate=a5 q_df=a5 q_bh=a5 |             HOLD
+  71 ns | clr=0 ce=1 d=3c | q_gate=3c q_df=3c q_bh=3c |             LOAD
+  91 ns | clr=0 ce=0 d=65 | q_gate=3c q_df=3c q_bh=3c |             PERS
+ 111 ns | clr=0 ce=1 d=cb | q_gate=cb q_df=cb q_bh=cb |             PERS
+ 131 ns | clr=0 ce=0 d=7a | q_gate=cb q_df=cb q_bh=cb |             PERS
+ 151 ns | clr=0 ce=0 d=bc | q_gate=cb q_df=cb q_bh=cb |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 5: 0 mismatches -> PASS
+testbench.sv:61: $finish called at 152 (1ns)

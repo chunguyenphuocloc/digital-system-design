@@ -1,0 +1,6 @@
+=== Part D Ch1 Ex05: reg8 with Sync Clr > CE (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=11 | clr=0 ce=1 d=29 -> q=29
+t=31 | clr=0 ce=0 d=ff -> q=29 (hold)
+t=51 | clr=1 ce=1 d=ff -> q=00 (clr priority over ce)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch1_Ex05: 0 mismatches -> PASS
+Ch1_Ex05_Reg8_Sync_Clr_CE.sv:34: $finish called at 51 (1ns)

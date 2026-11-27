@@ -1,0 +1,21 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 31 | 8-to-3 priority encoder (casez)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | input         | gate / dataflow / behavioral | check
+  11 ns | sel=00000001 | code_gate=000 code_df=000 code_bh=000 |           ONEHOT
+  22 ns | sel=00000010 | code_gate=001 code_df=001 code_bh=001 |           ONEHOT
+  33 ns | sel=00000100 | code_gate=010 code_df=010 code_bh=010 |           ONEHOT
+  44 ns | sel=00001000 | code_gate=011 code_df=011 code_bh=011 |           ONEHOT
+  55 ns | sel=00010000 | code_gate=100 code_df=100 code_bh=100 |           ONEHOT
+  66 ns | sel=00100000 | code_gate=101 code_df=101 code_bh=101 |           ONEHOT
+  77 ns | sel=01000000 | code_gate=110 code_df=110 code_bh=110 |           ONEHOT
+  88 ns | sel=10000000 | code_gate=111 code_df=111 code_bh=111 |           ONEHOT
+  99 ns | sel=00000000 | code_gate=111 code_df=111 code_bh=111 |             ZERO
+ 110 ns | sel=01100101 | code_gate=000 code_df=000 code_bh=000 |             PERS
+ 121 ns | sel=11001011 | code_gate=000 code_df=000 code_bh=000 |             PERS
+ 132 ns | sel=01111010 | code_gate=001 code_df=001 code_bh=001 |             PERS
+ 143 ns | sel=10111100 | code_gate=010 code_df=010 code_bh=010 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 31: 0 mismatches -> PASS
+testbench.sv:55: $finish called at 144 (1ns)

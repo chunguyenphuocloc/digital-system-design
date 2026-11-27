@@ -1,0 +1,30 @@
+VCD info: dumpfile dump.vcd opened for output.
+HW4 B6 -
+t=20000 x=1 history=0001 | z(str df beh)=000 exp=0 PASS
+t=30000 x=1 history=0011 | z(str df beh)=000 exp=0 PASS
+t=40000 x=1 history=0110 | z(str df beh)=000 exp=0 PASS
+t=50000 x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+t=60000 x=0 history=1011 | z(str df beh)=000 exp=0 PASS
+t=70000 x=0 history=0110 | z(str df beh)=000 exp=0 PASS
+t=80000 x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+t=90000 x=1 history=1011 | z(str df beh)=000 exp=0 PASS
+t=100000 x=1 history=0110 | z(str df beh)=000 exp=0 PASS
+t=110000 x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+t=120000 x=1 history=1010 | z(str df beh)=000 exp=0 PASS
+t=130000 x=1 history=0101 | z(str df beh)=000 exp=0 PASS
+t=140000 x=1 history=1011 | z(str df beh)=000 exp=0 PASS
+t=150000 x=1 history=0111 | z(str df beh)=000 exp=0 PASS
+t=160000 x=1 history=1110 | z(str df beh)=000 exp=0 PASS
+t=170000 x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+t=180000 x=1 history=1011 | z(str df beh)=000 exp=0 PASS
+t=190000 x=1 history=0111 | z(str df beh)=000 exp=0 PASS
+t=200000 x=0 history=1110 | z(str df beh)=000 exp=0 PASS
+t=210000 x=0 history=1100 | z(str df beh)=000 exp=0 PASS
+t=220000 x=1 history=1001 | z(str df beh)=000 exp=0 PASS
+t=230000 x=1 history=0011 | z(str df beh)=000 exp=0 PASS
+t=240000 x=1 history=0110 | z(str df beh)=000 exp=0 PASS
+t=250000 x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+detections = 5 (expected 5)
+Errors = 0
+C:\Users\Hotbo\.gemini\antigravity\brain\1734ae11-e137-499c-9dfc-1992fc96b3bc\scratch\GITHUB_STAGING\digital-system-design\homework\hw-04-combinational-and-serial-fsm\src\Part_B6_Moore_1101_Sequence_Detector\verilog\testbench.sv:53: $finish called at 260000 (1ps)
+t=260000 x=0 history=1010 | z(str df beh)=000 exp=0 PASS

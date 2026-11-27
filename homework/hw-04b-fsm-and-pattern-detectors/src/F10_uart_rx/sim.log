@@ -1,0 +1,7 @@
+Injecting 2-clock low glitch on rx (CPB/2 = 8 clocks)...
+  2-clock glitch rejected cleanly (state returned to IDLE, valid_cnt=0).
+  All 22 good frames received accurately (valid_cnt = 22, ferr_cnt = 0).
+  Injecting corrupt frame (byte=0xA5, stop_bit=0)...
+  Bad stop-bit frame flagged ferr=1 without asserting valid (ferr_cnt=1, valid_cnt=22).
+F10 tb_uart_rx: 22 good bytes + 2-clk glitch + bad stop bit verified, 0 errors -> *** PASS ***
+tb_uart_rx.v:99: $finish called at 38015000 (1ps)

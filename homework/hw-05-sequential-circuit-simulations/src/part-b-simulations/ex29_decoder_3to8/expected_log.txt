@@ -1,0 +1,20 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 29 | 3-to-8 active-LOW decoder
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | in    | gate / dataflow / behavioral         | check
+  11 ns | s=000 | res_gate=11111110 res_df=11111110 res_bh=11111110 |              DEC
+  22 ns | s=001 | res_gate=11111101 res_df=11111101 res_bh=11111101 |              DEC
+  33 ns | s=010 | res_gate=11111011 res_df=11111011 res_bh=11111011 |              DEC
+  44 ns | s=011 | res_gate=11110111 res_df=11110111 res_bh=11110111 |              DEC
+  55 ns | s=100 | res_gate=11101111 res_df=11101111 res_bh=11101111 |              DEC
+  66 ns | s=101 | res_gate=11011111 res_df=11011111 res_bh=11011111 |              DEC
+  77 ns | s=110 | res_gate=10111111 res_df=10111111 res_bh=10111111 |              DEC
+  88 ns | s=111 | res_gate=01111111 res_df=01111111 res_bh=01111111 |              DEC
+  99 ns | s=101 | res_gate=11011111 res_df=11011111 res_bh=11011111 |             PERS
+ 110 ns | s=011 | res_gate=11110111 res_df=11110111 res_bh=11110111 |             PERS
+ 121 ns | s=010 | res_gate=11111011 res_df=11111011 res_bh=11111011 |             PERS
+ 132 ns | s=100 | res_gate=11101111 res_df=11101111 res_bh=11101111 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 29: 0 mismatches -> PASS
+testbench.sv:54: $finish called at 133 (1ns)

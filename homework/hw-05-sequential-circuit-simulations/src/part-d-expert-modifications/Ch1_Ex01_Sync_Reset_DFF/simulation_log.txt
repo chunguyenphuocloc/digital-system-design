@@ -1,0 +1,5 @@
+=== Part D Ch1 Ex01: DFF with Synchronous Reset (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=11 | r=0 d=1 -> q_gate=1 q_df=1 q_bh=1
+t=31 | r=1 d=1 -> q_gate=0 q_df=0 q_bh=0 (sync reset active)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch1_Ex01: 0 mismatches -> PASS
+Ch1_Ex01_Sync_Reset_DFF.sv:54: $finish called at 31 (1ns)

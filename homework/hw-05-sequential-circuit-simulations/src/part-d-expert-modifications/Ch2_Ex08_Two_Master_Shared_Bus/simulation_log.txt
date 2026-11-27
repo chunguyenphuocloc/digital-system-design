@@ -1,0 +1,6 @@
+=== Part D Ch2 Ex08: 2-Master Shared Bus with Arbiter (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+req1=1 i1=1 req2=0 i2=0 | en1=1 en2=0 bus=1
+req1=0 i1=1 req2=1 i2=0 | en1=0 en2=1 bus=0
+req1=1 i1=1 req2=1 i2=0 | en1=1 en2=0 bus=1 (no contention!)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch2_Ex08: 0 mismatches -> PASS
+Ch2_Ex08_Two_Master_Shared_Bus.sv:41: $finish called at 30 (1ns)

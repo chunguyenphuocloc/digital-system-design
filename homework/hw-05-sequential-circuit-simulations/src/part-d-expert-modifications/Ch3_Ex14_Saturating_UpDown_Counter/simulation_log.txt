@@ -1,0 +1,6 @@
+=== Part D Ch3 Ex14: Saturating Up/Down Counter (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+Count down at 00 with sat=1 -> q=00 (saturates at 00!)
+Count down at 00 with sat=0 -> q=ff (wraps to FF!)
+Count up at FF with sat=1   -> q=ff (saturates at FF!)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch3_Ex14: 0 mismatches -> PASS
+Ch3_Ex14_Saturating_UpDown_Counter.sv:43: $finish called at 71 (1ns)

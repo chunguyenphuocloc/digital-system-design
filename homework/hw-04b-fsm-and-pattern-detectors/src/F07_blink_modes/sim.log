@@ -1,0 +1,7 @@
+Mode OFF : led held at 0 for 10 clocks (state=0)
+  Mode SLOW: 4 toggles in 32 clocks (half-period = 8 clocks, exp 4 toggles)
+  Mode FAST: 8 toggles in 16 clocks (half-period = 2 clocks, exp 8 toggles)
+  Mode ON  : led held at 1 for 10 clocks (state=3)
+  Mode OFF : wrapped around to OFF cleanly (state=0, led=0)
+F07 tb_blink: All 4 modes & toggle half-periods verified, 0 errors -> *** PASS ***
+tb_blink.v:81: $finish called at 726000 (1ps)

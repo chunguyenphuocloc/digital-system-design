@@ -1,0 +1,8 @@
+=== Part D Ch6 Ex39/40/43: Multiplier Latency Comparison (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+Cycle 0 (before clk) | comb=057 reg1=000 pipe3=000
+Cycle 1 (after clk)  | comb=057 reg1=057 pipe3=000
+Cycle 2 (after clk)  | comb=014 reg1=014 pipe3=000
+Cycle 3 (after clk)  | comb=014 reg1=014 pipe3=057
+Cycle 4 (after clk)  | comb=014 reg1=014 pipe3=014
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch6_Ex39_40_43: 0 mismatches -> PASS
+Ch6_Ex39_40_43_Multiplier_Latency.sv:50: $finish called at 71 (1ns)

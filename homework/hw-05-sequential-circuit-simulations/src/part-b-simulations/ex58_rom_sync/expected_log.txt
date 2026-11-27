@@ -1,0 +1,18 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 58 | 32x4 Synchronous ROM
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs      | gate / dataflow / behavioral   | check
+  11 ns | en=1 addr=00 | data_gate=2 data_df=2 data_bh=2 |              ROM
+  31 ns | en=1 addr=01 | data_gate=2 data_df=2 data_bh=2 |              ROM
+  51 ns | en=1 addr=02 | data_gate=e data_df=e data_bh=e |              ROM
+  71 ns | en=1 addr=03 | data_gate=4 data_df=4 data_bh=4 |              ROM
+  91 ns | en=1 addr=04 | data_gate=b data_df=b data_bh=b |              ROM
+ 111 ns | en=1 addr=05 | data_gate=7 data_df=7 data_bh=7 |              ROM
+ 131 ns | en=1 addr=05 | data_gate=7 data_df=7 data_bh=7 |             PERS
+ 151 ns | en=1 addr=0b | data_gate=6 data_df=6 data_bh=6 |             PERS
+ 171 ns | en=1 addr=1a | data_gate=f data_df=f data_bh=f |             PERS
+ 191 ns | en=1 addr=1c | data_gate=9 data_df=9 data_bh=9 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 58: 0 mismatches -> PASS
+testbench.sv:61: $finish called at 192 (1ns)

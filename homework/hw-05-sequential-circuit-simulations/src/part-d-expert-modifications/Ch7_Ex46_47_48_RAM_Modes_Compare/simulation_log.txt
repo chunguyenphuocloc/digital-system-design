@@ -1,0 +1,7 @@
+=== Part D Ch7 Ex46+47+48: RF vs WF vs NC RAM Modes (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+Step 1 (Preload RAM[5]=A)  | RF=0 WF=a NC=0
+Step 2 (Read RAM[5]=A)     | RF=a WF=a NC=a
+Step 3 (Read RAM[0]=7)     | RF=7 WF=7 NC=7 (NC now holds 7)
+Step 4 (Write RAM[5]<=3)   | RF=a(old A) WF=3(new 3) NC=7(held 7)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch7_Ex46_47_48: 0 mismatches -> PASS
+Ch7_Ex46_47_48_RAM_Modes_Compare.sv:54: $finish called at 91 (1ns)

@@ -1,0 +1,21 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 24 | 8-bit PISO shift register
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs        | gate / dataflow / behavioral | check
+  11 ns | aload=1 d=a5 | so_gate=1 so_df=1 so_bh=1 |             LOAD
+  31 ns | aload=0 d=a5 | so_gate=0 so_df=0 so_bh=0 |             SHFT
+  51 ns | aload=0 d=a5 | so_gate=1 so_df=1 so_bh=1 |             SHFT
+  71 ns | aload=0 d=a5 | so_gate=0 so_df=0 so_bh=0 |             SHFT
+  91 ns | aload=0 d=a5 | so_gate=0 so_df=0 so_bh=0 |             SHFT
+ 111 ns | aload=0 d=a5 | so_gate=1 so_df=1 so_bh=1 |             SHFT
+ 131 ns | aload=0 d=a5 | so_gate=0 so_df=0 so_bh=0 |             SHFT
+ 151 ns | aload=0 d=a5 | so_gate=1 so_df=1 so_bh=1 |             SHFT
+ 171 ns | aload=0 d=a5 | so_gate=0 so_df=0 so_bh=0 |             SHFT
+ 191 ns | aload=1 d=65 | so_gate=0 so_df=0 so_bh=0 |             PERS
+ 211 ns | aload=0 d=cb | so_gate=1 so_df=1 so_bh=1 |             PERS
+ 231 ns | aload=0 d=7a | so_gate=1 so_df=1 so_bh=1 |             PERS
+ 251 ns | aload=0 d=bc | so_gate=0 so_df=0 so_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 24: 0 mismatches -> PASS
+testbench.sv:60: $finish called at 252 (1ns)

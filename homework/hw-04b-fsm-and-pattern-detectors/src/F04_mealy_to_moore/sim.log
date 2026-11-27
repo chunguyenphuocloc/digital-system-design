@@ -1,0 +1,16 @@
+clk | din | Mealy_z (same clk) | Moore_z (after posedge)
+----+-----+--------------------+------------------------
+  0 |  0  |         0          |           0
+  1 |  0  |         1          |           1
+  2 |  1  |         0          |           0
+  3 |  1  |         1          |           1
+  4 |  1  |         1          |           1
+  5 |  0  |         0          |           0
+  6 |  0  |         1          |           1
+  7 |  1  |         0          |           0
+  8 |  0  |         0          |           0
+  9 |  1  |         0          |           0
+ 10 |  1  |         1          |           1
+ 11 |  0  |         0          |           0
+F04 tb_eq: 512 cycles checked (Mealy & Moore match 100%), 0 errors -> *** PASS ***
+tb_eq.v:62: $finish called at 5126000 (1ps)

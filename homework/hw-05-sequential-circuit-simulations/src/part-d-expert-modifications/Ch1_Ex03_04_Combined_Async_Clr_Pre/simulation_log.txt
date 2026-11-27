@@ -1,0 +1,6 @@
+=== Part D Ch1 Ex03+04: Combined Async Clear & Preset (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=5 | clr=0 pre=1 -> q=1 (preset to 1)
+t=10 | clr=1 pre=1 -> q=0 (both=1: clr dominates -> 0)
+t=31 | clr=0 pre=0 d=1 -> q=1 (clocked load)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch1_Ex03_04: 0 mismatches -> PASS
+Ch1_Ex03_04_Combined_Async_Clr_Pre.sv:39: $finish called at 31 (1ns)

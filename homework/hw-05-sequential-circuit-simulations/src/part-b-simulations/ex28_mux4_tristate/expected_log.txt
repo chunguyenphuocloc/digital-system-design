@@ -1,0 +1,20 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 28 | 4-to-1 MUX (tri-state buffers)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs          | gate / dataflow / behavioral | check
+  11 ns | s=00 dcba=1010 | o_gate=0 o_df=0 o_bh=0 |              SEL
+  22 ns | s=01 dcba=1010 | o_gate=1 o_df=1 o_bh=1 |              SEL
+  33 ns | s=10 dcba=1010 | o_gate=0 o_df=0 o_bh=0 |              SEL
+  44 ns | s=11 dcba=1010 | o_gate=1 o_df=1 o_bh=1 |              SEL
+  55 ns | s=00 dcba=0101 | o_gate=1 o_df=1 o_bh=1 |              SEL
+  66 ns | s=01 dcba=0101 | o_gate=0 o_df=0 o_bh=0 |              SEL
+  77 ns | s=10 dcba=0101 | o_gate=1 o_df=1 o_bh=1 |              SEL
+  88 ns | s=11 dcba=0101 | o_gate=0 o_df=0 o_bh=0 |              SEL
+  99 ns | s=10 dcba=0101 | o_gate=1 o_df=1 o_bh=1 |             PERS
+ 110 ns | s=00 dcba=1011 | o_gate=1 o_df=1 o_bh=1 |             PERS
+ 121 ns | s=11 dcba=1010 | o_gate=1 o_df=1 o_bh=1 |             PERS
+ 132 ns | s=11 dcba=1100 | o_gate=1 o_df=1 o_bh=1 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 28: 0 mismatches -> PASS
+testbench.sv:56: $finish called at 133 (1ns)

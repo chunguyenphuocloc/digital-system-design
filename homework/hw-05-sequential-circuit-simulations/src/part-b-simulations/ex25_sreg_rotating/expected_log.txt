@@ -1,0 +1,21 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 25 | 8-bit Johnson (twisted-ring) counter
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | in  | gate / dataflow / behavioral | check
+  11 ns | s=1 | q_gate=ff q_df=ff q_bh=ff |              SET
+  31 ns | s=0 | q_gate=fe q_df=fe q_bh=fe |             JCNT
+  51 ns | s=0 | q_gate=fc q_df=fc q_bh=fc |             JCNT
+  71 ns | s=0 | q_gate=f8 q_df=f8 q_bh=f8 |             JCNT
+  91 ns | s=0 | q_gate=f0 q_df=f0 q_bh=f0 |             JCNT
+ 111 ns | s=0 | q_gate=e0 q_df=e0 q_bh=e0 |             JCNT
+ 131 ns | s=0 | q_gate=c0 q_df=c0 q_bh=c0 |             JCNT
+ 151 ns | s=0 | q_gate=80 q_df=80 q_bh=80 |             JCNT
+ 171 ns | s=0 | q_gate=00 q_df=00 q_bh=00 |             JCNT
+ 191 ns | s=0 | q_gate=01 q_df=01 q_bh=01 |             PERS
+ 211 ns | s=0 | q_gate=03 q_df=03 q_bh=03 |             PERS
+ 231 ns | s=0 | q_gate=07 q_df=07 q_bh=07 |             PERS
+ 251 ns | s=0 | q_gate=0f q_df=0f q_bh=0f |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 25: 0 mismatches -> PASS
+testbench.sv:58: $finish called at 252 (1ns)

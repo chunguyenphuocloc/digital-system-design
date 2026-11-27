@@ -1,0 +1,15 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 56 | Dual-port RAM 32x4 (False Sync)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs                  | outputs       | check
+  11 ns | we=1 a=01 dpra=00 di=7 | spo=7 dpo=0 |              WR1
+  31 ns | we=1 a=02 dpra=01 di=b | spo=b dpo=7 |          WR2_RD1
+  51 ns | we=0 a=02 dpra=01 di=0 | spo=b dpo=7 |          RD2_RD1
+  71 ns | we=1 a=00 dpra=00 di=5 | spo=5 dpo=5 |             PERS
+  91 ns | we=1 a=01 dpra=00 di=b | spo=b dpo=5 |             PERS
+ 111 ns | we=1 a=02 dpra=01 di=a | spo=a dpo=b |             PERS
+ 131 ns | we=1 a=03 dpra=02 di=c | spo=c dpo=a |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 56: 0 mismatches -> PASS
+testbench.sv:63: $finish called at 132 (1ns)

@@ -1,0 +1,29 @@
+HW4 B6 -
+x=1 history=0001 | z(str df beh)=000 exp=0 PASS
+x=1 history=0011 | z(str df beh)=000 exp=0 PASS
+x=0 history=0110 | z(str df beh)=000 exp=0 PASS
+x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+x=1 history=1011 | z(str df beh)=000 exp=0 PASS
+x=0 history=0110 | z(str df beh)=000 exp=0 PASS
+x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+x=1 history=1011 | z(str df beh)=000 exp=0 PASS
+x=0 history=0110 | z(str df beh)=000 exp=0 PASS
+x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+x=0 history=1010 | z(str df beh)=000 exp=0 PASS
+x=1 history=0101 | z(str df beh)=000 exp=0 PASS
+x=1 history=1011 | z(str df beh)=000 exp=0 PASS
+x=1 history=0111 | z(str df beh)=000 exp=0 PASS
+x=0 history=1110 | z(str df beh)=000 exp=0 PASS
+x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+x=1 history=1011 | z(str df beh)=000 exp=0 PASS
+x=1 history=0111 | z(str df beh)=000 exp=0 PASS
+x=0 history=1110 | z(str df beh)=000 exp=0 PASS
+x=0 history=1100 | z(str df beh)=000 exp=0 PASS
+x=1 history=1001 | z(str df beh)=000 exp=0 PASS
+x=1 history=0011 | z(str df beh)=000 exp=0 PASS
+x=0 history=0110 | z(str df beh)=000 exp=0 PASS
+x=1 history=1101 | z(str df beh)=111 exp=1 PASS
+x=0 history=1010 | z(str df beh)=000 exp=0 PASS
+detections = 5 (expected 5)
+Errors = 0
+simulation finished @260ns

@@ -1,0 +1,13 @@
+VCD info: dumpfile dump.vcd opened for output.
+ a b bin | diff(s d b) bout(s d b)
+ 0 0  0  |    000        000      PASS
+ 0 0  1  |    111        111      PASS
+ 0 1  0  |    111        111      PASS
+ 0 1  1  |    000        111      PASS
+ 1 0  0  |    111        000      PASS
+ 1 0  1  |    000        000      PASS
+ 1 1  0  |    000        000      PASS
+ 1 1  1  |    111        111      PASS
+checked 8 input combinations
+Errors = 0
+C:\Users\Hotbo\.gemini\antigravity\brain\1734ae11-e137-499c-9dfc-1992fc96b3bc\scratch\GITHUB_STAGING\digital-system-design\homework\hw-04-combinational-and-serial-fsm\src\Part_A_Worked_Example_Full_Subtractor\verilog\testbench.sv:31: $finish called at 80000 (1ps)

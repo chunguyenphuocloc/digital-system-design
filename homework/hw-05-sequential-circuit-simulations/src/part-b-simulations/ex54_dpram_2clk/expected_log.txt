@@ -1,0 +1,14 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 54 | Dual-port RAM 32x4 (Two Clocks)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs                            | outputs       | check
+  11 ns | wea=1 enb=1 addra=03 addrb=03 dia=d | doa=0 dob=0 |              WRA
+  16 ns | wea=1 enb=1 addra=03 addrb=03 dia=d | doa=0 dob=d |              RDB
+  46 ns | wea=1 enb=1 addra=00 addrb=00 dia=5 | doa=0 dob=5 |             PERS
+  76 ns | wea=1 enb=1 addra=01 addrb=01 dia=b | doa=b dob=b |             PERS
+ 106 ns | wea=1 enb=1 addra=02 addrb=02 dia=a | doa=0 dob=a |             PERS
+ 136 ns | wea=1 enb=1 addra=03 addrb=03 dia=c | doa=c dob=c |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 54: 0 mismatches -> PASS
+testbench.sv:64: $finish called at 137 (1ns)

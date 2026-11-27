@@ -1,0 +1,7 @@
+=== Part D Ch5 Ex32: Universal 8-bit Barrel Shifter (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+SLL by 3: di=10100101 -> so=00101000 (0x28)
+SRL by 3: di=10100101 -> so=00010100 (0x14)
+SRA by 3: di=10100101 -> so=11110100 (0xf4)
+ROL by 3: di=10100101 -> so=00101101 (0x2d)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch5_Ex32: 0 mismatches -> PASS
+Ch5_Ex32_Universal_Barrel_Shifter.sv:40: $finish called at 20 (1ns)

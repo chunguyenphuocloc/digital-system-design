@@ -1,0 +1,15 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 38 | 8-bit unsigned comparator (a >= b)
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs    | gate / dataflow / behavioral | check
+  11 ns | a=80 b=7f | cmp_gate=1 cmp_df=1 cmp_bh=1 |               GT
+  22 ns | a=55 b=55 | cmp_gate=1 cmp_df=1 cmp_bh=1 |               EQ
+  33 ns | a=12 b=90 | cmp_gate=0 cmp_df=0 cmp_bh=0 |               LT
+  44 ns | a=84 b=65 | cmp_gate=1 cmp_df=1 cmp_bh=1 |             PERS
+  55 ns | a=0f b=cb | cmp_gate=0 cmp_df=0 cmp_bh=0 |             PERS
+  66 ns | a=80 b=7a | cmp_gate=1 cmp_df=1 cmp_bh=1 |             PERS
+  77 ns | a=4c b=bc | cmp_gate=0 cmp_df=0 cmp_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 38: 0 mismatches -> PASS
+testbench.sv:54: $finish called at 78 (1ns)

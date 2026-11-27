@@ -1,0 +1,12 @@
+HW4 Bonus -
+n=01  -n expected=FF  str=FF df=FF beh=FF  PASS
+n=05  -n expected=FB  str=FB df=FB beh=FB  PASS
+n=14  -n expected=EC  str=EC df=EC beh=EC  PASS
+n=80  -n expected=80  str=80 df=80 beh=80  PASS
+n=00  -n expected=00  str=00 df=00 beh=00  PASS
+n=FF  -n expected=01  str=01 df=01 beh=01  PASS
+n=6C  -n expected=94  str=94 df=94 beh=94  PASS
+n=37  -n expected=C9  str=C9 df=C9 beh=C9  PASS
+checked 8 numbers
+Errors = 0
+simulation finished @720ns

@@ -1,0 +1,17 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 4 | D flip-flop with asynchronous preset
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs    | gate / dataflow / behavioral | check
+  11 ns | pre=1 d=0 | q_gate=1 q_df=1 q_bh=1 |               OK
+  31 ns | pre=0 d=0 | q_gate=0 q_df=0 q_bh=0 |               OK
+  35 ns | pre=1 d=0 | q_gate=1 q_df=1 q_bh=1 |            ASYNC
+  51 ns | pre=0 d=0 | q_gate=0 q_df=0 q_bh=0 |               OK
+  71 ns | pre=0 d=1 | q_gate=1 q_df=1 q_bh=1 |               OK
+  91 ns | pre=0 d=1 | q_gate=1 q_df=1 q_bh=1 |             PERS
+ 111 ns | pre=1 d=1 | q_gate=1 q_df=1 q_bh=1 |             PERS
+ 131 ns | pre=1 d=0 | q_gate=1 q_df=1 q_bh=1 |             PERS
+ 151 ns | pre=0 d=0 | q_gate=0 q_df=0 q_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 4: 0 mismatches -> PASS
+testbench.sv:60: $finish called at 152 (1ns)

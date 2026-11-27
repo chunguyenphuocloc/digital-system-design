@@ -1,0 +1,5 @@
+Sample check:  0 *  7 =   0 (0x00) | clocks from start to done = 9
+  Sample check: 13 * 11 = 143 (0x8f) | clocks from start to done = 9
+  Sample check: 15 * 15 = 225 (0xe1) | clocks from start to done = 9
+F06 tb_mult4: All 256 products verified (9 clocks each), 0 errors -> *** PASS ***
+tb_mult4.v:53: $finish called at 25606000 (1ps)

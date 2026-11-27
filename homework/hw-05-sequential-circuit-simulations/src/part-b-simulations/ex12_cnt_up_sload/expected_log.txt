@@ -1,0 +1,17 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 12 | 8-bit up counter with sync load
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs        | gate / dataflow / behavioral | check
+  11 ns | sload=1 d=50 | q_gate=50 q_df=50 q_bh=50 |            SLOAD
+  31 ns | sload=0 d=50 | q_gate=51 q_df=51 q_bh=51 |              CNT
+  51 ns | sload=0 d=50 | q_gate=52 q_df=52 q_bh=52 |              CNT
+  71 ns | sload=0 d=50 | q_gate=53 q_df=53 q_bh=53 |              CNT
+  91 ns | sload=0 d=50 | q_gate=54 q_df=54 q_bh=54 |              CNT
+ 111 ns | sload=1 d=65 | q_gate=65 q_df=65 q_bh=65 |             PERS
+ 131 ns | sload=0 d=cb | q_gate=66 q_df=66 q_bh=66 |             PERS
+ 151 ns | sload=0 d=7a | q_gate=67 q_df=67 q_bh=67 |             PERS
+ 171 ns | sload=1 d=bc | q_gate=bc q_df=bc q_bh=bc |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 12: 0 mismatches -> PASS
+testbench.sv:60: $finish called at 172 (1ns)

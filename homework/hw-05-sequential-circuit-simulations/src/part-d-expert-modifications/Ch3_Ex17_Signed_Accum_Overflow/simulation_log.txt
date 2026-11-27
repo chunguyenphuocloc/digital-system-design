@@ -1,0 +1,4 @@
+=== Part D Ch3 Ex17: Signed Accumulator with Overflow (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=391 | d=+7 -> q=-123 (0x85) ovf=1 [OVERFLOW DETECTED!]
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch3_Ex17: 0 mismatches -> PASS
+Ch3_Ex17_Signed_Accum_Overflow.sv:41: $finish called at 411 (1ns)

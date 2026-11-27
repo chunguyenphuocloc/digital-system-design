@@ -1,0 +1,5 @@
+=== Part D Ch2 Ex07: 8-bit Tri-State Bus Driver (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+t=0 i=29 -> o=00101001 (0x29)
+t=1 i=29 -> o=zzzzzzzz (High-Z)
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch2_Ex07: 0 mismatches -> PASS
+Ch2_Ex07_8Bit_TriState_Bus.sv:28: $finish called at 10 (1ns)

@@ -1,0 +1,15 @@
+=== Part D Ch3 Ex09: Modulo-10 BCD Counter (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+cycle 01 | q=1 (0x01) tc=0
+cycle 02 | q=2 (0x02) tc=0
+cycle 03 | q=3 (0x03) tc=0
+cycle 04 | q=4 (0x04) tc=0
+cycle 05 | q=5 (0x05) tc=0
+cycle 06 | q=6 (0x06) tc=0
+cycle 07 | q=7 (0x07) tc=0
+cycle 08 | q=8 (0x08) tc=0
+cycle 09 | q=9 (0x09) tc=1
+cycle 10 | q=0 (0x00) tc=0
+cycle 11 | q=1 (0x01) tc=0
+cycle 12 | q=2 (0x02) tc=0
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch3_Ex09: 0 mismatches -> PASS
+Ch3_Ex09_Modulo10_BCD_Counter.sv:35: $finish called at 251 (1ns)

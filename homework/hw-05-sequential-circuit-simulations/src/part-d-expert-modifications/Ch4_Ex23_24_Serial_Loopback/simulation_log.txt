@@ -1,0 +1,11 @@
+=== Part D Ch4 Ex23+24: PISO->SIPO Loopback (Chu Nguyen Phuoc Loc PLACEHOLDER_ID) ===
+clk 1 | line=0 | rx_byte=00
+clk 2 | line=1 | rx_byte=00
+clk 3 | line=0 | rx_byte=01
+clk 4 | line=1 | rx_byte=02
+clk 5 | line=0 | rx_byte=05
+clk 6 | line=0 | rx_byte=0a
+clk 7 | line=1 | rx_byte=14
+clk 8 | line=0 | rx_byte=29
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] PartD_Ch4_Ex23_24: tx=29 rx=29, 0 mismatches -> PASS
+Ch4_Ex23_24_Serial_Loopback.sv:42: $finish called at 151 (1ns)

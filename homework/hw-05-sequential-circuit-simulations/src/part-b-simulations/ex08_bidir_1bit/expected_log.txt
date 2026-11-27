@@ -1,0 +1,20 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 8 | 1-bit bidirectional buffer
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs        | gate / dataflow / behavioral | check
+  11 ns | t=0 i=0 ext=0 | io=0 o_gate=0 o_df=0 o_bh=0 |               OK
+  22 ns | t=0 i=0 ext=1 | io=1 o_gate=1 o_df=1 o_bh=1 |               OK
+  33 ns | t=0 i=1 ext=0 | io=0 o_gate=0 o_df=0 o_bh=0 |               OK
+  44 ns | t=0 i=1 ext=1 | io=1 o_gate=1 o_df=1 o_bh=1 |               OK
+  55 ns | t=1 i=0 ext=0 | io=0 o_gate=0 o_df=0 o_bh=0 |               OK
+  66 ns | t=1 i=0 ext=1 | io=0 o_gate=0 o_df=0 o_bh=0 |               OK
+  77 ns | t=1 i=1 ext=0 | io=1 o_gate=1 o_df=1 o_bh=1 |               OK
+  88 ns | t=1 i=1 ext=1 | io=1 o_gate=1 o_df=1 o_bh=1 |               OK
+  99 ns | t=1 i=0 ext=1 | io=0 o_gate=0 o_df=0 o_bh=0 |             PERS
+ 110 ns | t=0 i=1 ext=1 | io=1 o_gate=1 o_df=1 o_bh=1 |             PERS
+ 121 ns | t=0 i=1 ext=0 | io=0 o_gate=0 o_df=0 o_bh=0 |             PERS
+ 132 ns | t=1 i=0 ext=0 | io=0 o_gate=0 o_df=0 o_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 8: 0 mismatches -> PASS
+testbench.sv:54: $finish called at 133 (1ns)

@@ -1,0 +1,7 @@
+3000 random bits compared (det_sr vs det0110_mealy): 0 differences
+  Match counts over 3000 random bits (expected ~3000/16 = 187.5):
+    pattern 0110 : 193 matches
+    pattern 1001 : 189 matches
+    pattern 1111 : 158 matches
+P03 tb_det_sr: 3000 random bits verified with 0 differences -> *** PASS ***
+tb_det_sr.v:50: $finish called at 30006000 (1ps)

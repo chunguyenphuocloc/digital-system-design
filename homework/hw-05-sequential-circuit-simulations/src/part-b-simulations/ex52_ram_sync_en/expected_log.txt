@@ -1,0 +1,15 @@
+VCD info: dumpfile dump.vcd opened for output.
+==============================================================
+ DSD HW5 | Example 52 | Single-port Block RAM with Enable
+ Student : Chu Nguyen Phuoc Loc   ID : PLACEHOLDER_ID
+==============================================================
+  time | inputs                | gate / dataflow / behavioral   | check
+  11 ns | en=1 we=1 addr=05 di=a | dout_gate=0 dout_df=0 dout_bh=0 |              WR1
+  31 ns | en=1 we=1 addr=05 di=c | dout_gate=a dout_df=a dout_bh=a |           WR2_RF
+  51 ns | en=1 we=0 addr=05 di=0 | dout_gate=c dout_df=c dout_bh=c |               RD
+  71 ns | en=1 we=1 addr=00 di=5 | dout_gate=0 dout_df=0 dout_bh=0 |             PERS
+  91 ns | en=1 we=1 addr=01 di=b | dout_gate=0 dout_df=0 dout_bh=0 |             PERS
+ 111 ns | en=1 we=1 addr=02 di=a | dout_gate=0 dout_df=0 dout_bh=0 |             PERS
+ 131 ns | en=1 we=1 addr=03 di=c | dout_gate=0 dout_df=0 dout_bh=0 |             PERS
+RESULT [Chu Nguyen Phuoc Loc PLACEHOLDER_ID] Example 52: 0 mismatches -> PASS
+testbench.sv:63: $finish called at 132 (1ns)
