@@ -1,0 +1,9 @@
+{
+ "tb_maindec_bne": "lw  : 5 cycles checked\nsw  : 4 cycles checked\nR   : 4 cycles checked\nbeq : 3 cycles checked\naddi: 4 cycles checked\nj   : 3 cycles checked\nbne : 3 cycles checked (+ return to S0)\nmaindec_bne FSM (13 states, 19 transitions): 0 errors -> PASS",
+ "asm_bne": "9 words, 14 instructions executed, 52 cycles, CPI = 3.714",
+ "tb_top_bne_directed": "14 instructions, 52 cycles, CPI = 3.714\nFSM coverage: state visits S0..S12:\n S0:15 S1:14 S2:1 S3:0 S4:0 S5:1 S6:3 S7:3 S8:0 S9:6 S10:6 S11:0 S12:4\nstates covered 9/13, transitions covered 12/19\n0 errors -> PASS: all instructions work",
+ "tb_top_bne_regression": "16 instructions, 62 cycles, CPI = 3.875\nFSM coverage: state visits S0..S12:\n S0:17 S1:16 S2:3 S3:1 S4:1 S5:2 S6:7 S7:7 S8:2 S9:3 S10:3 S11:1 S12:0\nstates covered 12/13, transitions covered 17/19\n0 errors -> PASS: all instructions work",
+ "mut1_log": "ERROR instr 5: pc=00000014 expected 00000008\nERROR pc 00000008: 3 cycles, expected 4\nERROR pc 00000008: 0 writes, expected 1\nERROR instr 6: pc=00000018 expected 0000000c\nERROR pc 0000000c: reg write $3=00000063, expected kind 1 $2=00000001\nERROR instr 7: pc=0000001c expected 00000010",
+ "mut2_log": "bne : 3 cycles checked (+ return to S0)\nERROR instr 5: pc=00000002 expected 00000008",
+ "mut3_log": "ASSERTION FAILED at 125: BNE asserted outside S12 (state S6)\nERROR instr 3: pc=00000003 expected 0000000c\nERROR pc 0000000c: reg write $2=00000003, expected kind 1 $2=00000002\nERROR instr 4: pc=00000007 expected 00000010"
+}
