@@ -1,0 +1,22 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/09_fifo_checker_bind$ verilator --binary --timing --assert --coverage-user --top-module tb +define+BUG_COUNT fifo.sv fifo_sva.sv tb.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== Example 09: FIFO Checker via bind (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[375] %Error: fifo_sva.sv:23: Assertion failed in tb.dut.u_sva.A_DEC: A_DEC: count=2 after read from 2
+-Info: fifo_sva.sv:23: Verilog $stop, ignored due to +verilator+error+limit
+[425] %Error: fifo_sva.sv:23: Assertion failed in tb.dut.u_sva.A_DEC: A_DEC: count=2 after read from 2
+  [t=665] SCOREBOARD DATA ERR: read on empty model, DUT dout=bb
+  [t=685] SCOREBOARD DATA ERR: DUT dout=90 expected 73
+  [t=695] SCOREBOARD DATA ERR: DUT dout=af expected e9
+  [t=715] SCOREBOARD DATA ERR: DUT dout=b9 expected cc
+[725] %Error: fifo_sva.sv:23: Assertion failed in tb.dut.u_sva.A_DEC: A_DEC: count=2 after read from 2
+  [t=725] SCOREBOARD DATA ERR: read on empty model, DUT dout=73
+[805] %Error: fifo_sva.sv:23: Assertion failed in tb.dut.u_sva.A_DEC: A_DEC: count=2 after read from 2
+[815] %Error: fifo_sva.sv:23: Assertion failed in tb.dut.u_sva.A_DEC: A_DEC: count=2 after read from 2
+...
+  [t=665] SCOREBOARD DATA ERR: read on empty model, DUT dout=bb
+  [t=685] SCOREBOARD DATA ERR: DUT dout=90 expected 73
+  [t=695] SCOREBOARD DATA ERR: DUT dout=af expected e9
+- tb.sv:64: Verilog $finish
+COVER: full reached 37, fast fill 0, wr_full 45, rd_empty 0, simul 53
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 3us; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

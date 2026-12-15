@@ -1,0 +1,43 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/11_cover_assume_control$ Q1 (random req breaks M_REQ_HOLD) / Q2 (A_FAIR overlapped) / Q3 (buggy gnt=2'b11)
+[Q1: M_REQ_HOLD assume failures]
+=== Example 11: assume, assert, cover & control (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[235] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+-Info: tb_q1.sv:39: Verilog $stop, ignored due to +verilator+error+limit
+[385] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+[405] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+[425] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+[455] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+[475] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+[525] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+[565] %Error: tb_q1.sv:39: Assertion failed in tb.M_REQ_HOLD: assume: req[0] dropped without grant
+SUMMARY: C_BOTH hits=5 assertion/assume errors=8 -> FAIL
+- tb_q1.sv:84: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 570ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Q2: A_FAIR with overlapped |->]
+=== Example 11: assume, assert, cover & control (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+SUMMARY: C_BOTH hits=6 assertion/assume errors=0 -> PASS
+- tb_q2.sv:84: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 570ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Q3: Buggy arbiter granting 2'b11]
+=== Example 11: assume, assert, cover & control (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[35] %Error: tb_q3.sv:48: Assertion failed in tb.A_DEFER: A_DEFER: simultaneous grants
+-Info: tb_q3.sv:48: Verilog $stop, ignored due to +verilator+error+limit
+[45] %Error: tb_q3.sv:40: Assertion failed in tb.A_MUTEX: A_MUTEX: both grants high gnt=11
+[45] %Error: tb_q3.sv:48: Assertion failed in tb.A_DEFER: A_DEFER: simultaneous grants
+[55] %Error: tb_q3.sv:40: Assertion failed in tb.A_MUTEX: A_MUTEX: both grants high gnt=11
+[55] %Error: tb_q3.sv:44: Assertion failed in tb.A_FAIR: A_FAIR: arbiter did not alternate gnt=11
+[55] %Error: tb_q3.sv:48: Assertion failed in tb.A_DEFER: A_DEFER: simultaneous grants
+[65] %Error: tb_q3.sv:40: Assertion failed in tb.A_MUTEX: A_MUTEX: both grants high gnt=11
+[65] %Error: tb_q3.sv:44: Assertion failed in tb.A_FAIR: A_FAIR: arbiter did not alternate gnt=11
+...
+SUMMARY: C_BOTH hits=12 assertion/assume errors=23 -> FAIL
+- tb_q3.sv:83: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 570ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

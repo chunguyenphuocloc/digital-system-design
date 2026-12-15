@@ -1,0 +1,9 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/08_local_variables$ verilator --binary --timing --assert --coverage-user --top-module tb +define+BUG pipe.sv tb.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== Example 08: Local Variables in Pipeline (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[135] %Error: tb.sv:20: Assertion failed in tb.A_DATA: t=135 ns: pipeline output 0 wrong
+-Info: tb.sv:20: Verilog $stop, ignored due to +verilator+error+limit
+sent 20 transfers, errors = 1 -> FAIL
+- tb.sv:37: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 380ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

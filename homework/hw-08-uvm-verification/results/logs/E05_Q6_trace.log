@@ -1,0 +1,76 @@
+$ ./obj_dir_tb/Vtb +UVM_NO_RELNOTES +UVM_CONFIG_DB_TRACE
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/SET] Configuration scope='uvm_test_top.*' name='vif' (type virtual interface tiny_if) set accessor= = (virtual interface tiny_if) 'hb16b2000
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top' name='recording_detail' (type int) read accessor=uvm_test_top = null (failed lookup)
+UVM_INFO @ 0 ns: reporter [RNTST] Running test cfg_test...
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/SET] Configuration scope='uvm_test_top.m' name='n_samples' (type int) set accessor=uvm_test_top = (int) 'h4
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.m' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.m = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.m' name='recording_detail' (type int) read accessor=uvm_test_top.m = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.p' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.p = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.p' name='recording_detail' (type int) read accessor=uvm_test_top.p = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.p.analysis_imp' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.p.analysis_imp = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.p.analysis_imp' name='recording_detail' (type int) read accessor=uvm_test_top.p.analysis_imp = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.p.analysis_imp' name='check_connection_relationships' (type logic signed[4095:0]) read accessor=uvm_test_top.p.analysis_imp = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.s = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s' name='recording_detail' (type int) read accessor=uvm_test_top.s = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.m.ap' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.m.ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.m.ap' name='recording_detail' (type int) read accessor=uvm_test_top.m.ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.m.ap' name='check_connection_relationships' (type logic signed[4095:0]) read accessor=uvm_test_top.m.ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.m' name='vif' (type virtual interface tiny_if) read accessor=uvm_test_top.m = (virtual interface tiny_if) 'hb16b2000
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.m' name='n_samples' (type int) read accessor=uvm_test_top.m = (int) 'h4
+UVM_INFO tb.sv(34) @ 0 ns: uvm_test_top.m [CFG] n_samples = 4
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo' name='recording_detail' (type int) read accessor=uvm_test_top.s.fifo = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.put_export' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.put_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.put_export' name='recording_detail' (type int) read accessor=uvm_test_top.s.fifo.put_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.put_export' name='check_connection_relationships' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.put_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.get_peek_export' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.get_peek_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.get_peek_export' name='recording_detail' (type int) read accessor=uvm_test_top.s.fifo.get_peek_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.get_peek_export' name='check_connection_relationships' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.get_peek_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.put_ap' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.put_ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.put_ap' name='recording_detail' (type int) read accessor=uvm_test_top.s.fifo.put_ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.put_ap' name='check_connection_relationships' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.put_ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.get_ap' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.get_ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.get_ap' name='recording_detail' (type int) read accessor=uvm_test_top.s.fifo.get_ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.get_ap' name='check_connection_relationships' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.get_ap = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.analysis_export' name='recording_detail' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.analysis_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.analysis_export' name='recording_detail' (type int) read accessor=uvm_test_top.s.fifo.analysis_export = null (failed lookup)
+UVM_INFO C:/uvm-verilator/src\base\uvm_resource_db.svh(161) @ 0 ns: reporter [CFGDB/GET] Configuration scope='uvm_test_top.s.fifo.analysis_export' name='check_connection_relationships' (type logic signed[4095:0]) read accessor=uvm_test_top.s.fifo.analysis_export = null (failed lookup)
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "uvm_test_top" of the component "uvm_test_top" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "m" of the component "uvm_test_top.m" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "ap" of the component "uvm_test_top.m.ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "p" of the component "uvm_test_top.p" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "analysis_imp" of the component "uvm_test_top.p.analysis_imp" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "s" of the component "uvm_test_top.s" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "fifo" of the component "uvm_test_top.s.fifo" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "analysis_export" of the component "uvm_test_top.s.fifo.analysis_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "get_ap" of the component "uvm_test_top.s.fifo.get_ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "get_peek_export" of the component "uvm_test_top.s.fifo.get_peek_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "put_ap" of the component "uvm_test_top.s.fifo.put_ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "put_export" of the component "uvm_test_top.s.fifo.put_export" violates the uvm component name constraints
+UVM_INFO tb.sv(57) @ 15 ns: uvm_test_top.p [PRINT] got 8
+UVM_INFO tb.sv(57) @ 35 ns: uvm_test_top.p [PRINT] got 9
+UVM_INFO tb.sv(57) @ 45 ns: uvm_test_top.p [PRINT] got 9
+UVM_INFO tb.sv(57) @ 55 ns: uvm_test_top.p [PRINT] got 6
+UVM_INFO tb.sv(80) @ 56 ns: uvm_test_top.s [SUM] total = 32
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 56 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   42
+UVM_WARNING :   12
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[CFG]     1
+[CFGDB/GET]    33
+[CFGDB/SET]     2
+[PRINT]     4
+[RNTST]     1
+[SUM]     1
+[UVM/COMP/NAME]    12
+
+- C:/uvm-verilator/src\base\uvm_root.svh:585: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 56ns; walltime 0.015 s; speed 3.628 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 13 MB

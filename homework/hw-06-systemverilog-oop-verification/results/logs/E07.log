@@ -1,0 +1,17 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/07_static_param_classes$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb.sv && ./obj_dir_tb/Vtb
+=== Example 07: Static, Encapsulation & Parameterized Classes (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+Account::total() = 2
+after deposit(50)    : acc1 balance = 150
+withdraw(30)  -> 1   : acc1 balance = 120
+withdraw(500) -> 0   : acc1 balance = 120
+push 1 (11) -> 1
+push 2 (22) -> 1
+push 3 (33) -> 1
+push 4 (44) -> 1
+push 5 (55) -> 0
+pop -> 44, size = 3
+ss.pop() -> second, size = 1
+- tb.sv:80: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB

@@ -1,0 +1,15 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/10_functional_coverage$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb_exp.sv && ./obj_dir_tb/Vtb
+=== Example 10: Functional Coverage (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+after  10 random txns | total= 72.5% | op=100.0% a= 60.0% b=100.0% op_x_a= 30.0%
+after  50 random txns | total= 92.5% | op=100.0% a=100.0% b=100.0% op_x_a= 70.0%
+after 100 random txns | total= 97.5% | op=100.0% a=100.0% b=100.0% op_x_a= 90.0%
+after 200 random txns | total=100.0% | op=100.0% a=100.0% b=100.0% op_x_a=100.0%
+after 400 random txns | total=100.0% | op=100.0% a=100.0% b=100.0% op_x_a=100.0%
+after directed ADD (0 & 255) | total=100.0% | a=100.0% b=100.0% op_x_a=100.0%
+after directed SUB (0 & 255) | total=100.0% | a=100.0% b=100.0% op_x_a=100.0%
+after directed AND (0 & 255) | total=100.0% | a=100.0% b=100.0% op_x_a=100.0%
+after directed OR  (0 & 255) | total=100.0% | a=100.0% b=100.0% op_x_a=100.0%
+- tb_exp.sv:62: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 2.320 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

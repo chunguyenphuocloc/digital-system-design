@@ -1,0 +1,29 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/09_threads_ipc$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb.sv && ./obj_dir_tb/Vtb
+=== Example 09: Threads & IPC (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+  t= 5 ns | thread A finished (after 5 ns)
+  t=10 ns | thread B finished (after 10 ns)
+  t=10 ns | after fork..join
+  t=15 ns | thread C finished (after 5 ns)
+  t=15 ns | after fork..join_any (waiting for remaining child)
+  t=20 ns | thread D finished (after 10 ns)
+  t=20 ns | after wait fork
+  t=20 ns | right after fork..join_none
+  t=25 ns | thread E finished (after 5 ns)
+  t=26 ns | after #6
+  t=26 ns | T1 acquired bus
+  t=36 ns | T1 releasing bus
+  t=36 ns | T2 acquired bus
+  t=46 ns | T2 releasing bus
+  t=46 ns | producer put 100 (mbx.num=1)
+  t=46 ns | producer put 200 (mbx.num=2)
+  t=53 ns | consumer got 100
+  t=53 ns | producer put 300 (mbx.num=2)
+  t=60 ns | consumer got 200
+  t=60 ns | producer put 400 (mbx.num=2)
+  t=67 ns | consumer got 300
+  t=74 ns | consumer got 400
+  t=74 ns | parent received done_ev -> PASS
+- tb.sv:81: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 74ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

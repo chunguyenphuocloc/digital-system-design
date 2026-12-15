@@ -1,0 +1,16 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/05_class_basics$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb_exp.sv && ./obj_dir_tb/Vtb
+=== Example 05: Class Basics (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+p1 initial                 | addr=10 data=100feca  chk=25 payload={a0,a1,a2}
+p1 (p2.addr changed!)      | addr=20 data=100feca  chk=15 payload={a0,a1,a2}
+p2                         | addr=20 data=100feca  chk=15 payload={a0,a1,a2}
+p1 after shallow           | addr=20 data=100feca  chk=15 payload={a0,a1,a2}
+p1 after shallow p3.addr   | addr=20 data=100feca  chk=15 payload={a0,a1,a2}
+p3 shallow                 | addr=30 data=100feca  chk=5  payload={11,a1,a2}
+p1 after deep p3.pay[0]=0  | addr=20 data=100feca  chk=15 payload={a0,a1,a2}
+p3 deep                    | addr=20 data=100feca  chk=15 payload={0 ,a1,a2}
+p1 is null? 1
+p2 still alive!            | addr=20 data=100feca  chk=15 payload={a0,a1,a2}
+- tb_exp.sv:62: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB

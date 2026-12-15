@@ -1,0 +1,13 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/01b_four_state_x$ iverilog -g2012 -o sim.vvp tb.sv && vvp -n sim.vvp
+=== Example 01b: Four-State Values X and Z (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+default init: l4 = xxxx (logic), b4 = 0000 (bit)
+after l4 = 4'b10xz; b4 = l4 -> l4 = 10xz, b4 = 1000
+l4 + 1       = xxxx
+l4 & 4'b0000 = 0000
+(l4 ==  4'b10xz) = x
+(l4 === 4'b10xz) = 1
+if (l4 == 4'b1000) -> ELSE branch (X treated as false!)
+tri-state en=0 -> bus = z
+tri-state en=1 -> bus = 1
+$isunknown(l4) = 1, $isunknown(b4) = 0
+tb.sv:36: $finish called at 2000 (1ps)

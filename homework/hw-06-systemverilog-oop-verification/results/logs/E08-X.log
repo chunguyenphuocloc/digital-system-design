@@ -1,0 +1,72 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/08_randomization$ ./obj_dir_tb/Vtb +verilator+seed+1 / +2 / +3
+--- Seed +1 ---
+=== Example 08: Constrained Randomization (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+First 6 constrained-random transactions:
+  #1 | tag=1 op=ADD a=59  b=255 len=2 data=[3,2 ]
+  #2 | tag=3 op=ADD a=95  b=44  len=3 data=[1,2,9 ]
+  #3 | tag=0 op=OR  a=94  b=237 len=2 data=[3,7 ]
+  #4 | tag=2 op=SUB a=62  b=62  len=2 data=[7,0 ]
+  #5 | tag=3 op=ADD a=50  b=219 len=3 data=[3,7,7 ]
+  #6 | tag=0 op=ADD a=33  b=251 len=2 data=[1,1 ]
+Histogram over 2000 calls:
+  ADD =  999 ( 50.0%)  [exp 50.0%]
+  SUB =  499 ( 24.9%)  [exp 25.0%]
+  AND =  271 ( 13.6%)  [exp 12.5%]
+  OR  =  231 ( 11.6%)  [exp 12.5%]
+Inline constraint (op==SUB, a==50): ok=1 op=SUB a=50 b=41
+c_range OFF, with {a > 200}: ok=1 a=251
+c_range ON,  with {a > 200}: ok=0 (conflict! t.a stays 42)
+a.rand_mode(0), a=7, op==SUB: ok=1 a=7 b=6 (0 <= b <= 7)
+std::randomize dice = 3, $urandom_range(1,6) = 6
+- tb.sv:75: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 56.050 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+--- Seed +2 ---
+=== Example 08: Constrained Randomization (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+First 6 constrained-random transactions:
+  #1 | tag=3 op=AND a=95  b=127 len=3 data=[2,7,9 ]
+  #2 | tag=0 op=ADD a=59  b=190 len=3 data=[3,0,2 ]
+  #3 | tag=2 op=ADD a=55  b=252 len=2 data=[3,2 ]
+  #4 | tag=1 op=SUB a=86  b=31  len=4 data=[3,7,3,3 ]
+  #5 | tag=3 op=SUB a=70  b=41  len=3 data=[6,7,5 ]
+  #6 | tag=0 op=ADD a=93  b=125 len=3 data=[0,5,1 ]
+Histogram over 2000 calls:
+  ADD = 1025 ( 51.2%)  [exp 50.0%]
+  SUB =  482 ( 24.1%)  [exp 25.0%]
+  AND =  246 ( 12.3%)  [exp 12.5%]
+  OR  =  247 ( 12.3%)  [exp 12.5%]
+Inline constraint (op==SUB, a==50): ok=1 op=SUB a=50 b=21
+c_range OFF, with {a > 200}: ok=1 a=255
+c_range ON,  with {a > 200}: ok=0 (conflict! t.a stays 42)
+a.rand_mode(0), a=7, op==SUB: ok=1 a=7 b=7 (0 <= b <= 7)
+std::randomize dice = 2, $urandom_range(1,6) = 3
+- tb.sv:75: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 55.948 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+--- Seed +3 ---
+=== Example 08: Constrained Randomization (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+First 6 constrained-random transactions:
+  #1 | tag=3 op=ADD a=96  b=152 len=1 data=[0 ]
+  #2 | tag=0 op=SUB a=94  b=62  len=2 data=[6,4 ]
+  #3 | tag=2 op=OR  a=78  b=206 len=3 data=[7,7,1 ]
+  #4 | tag=1 op=SUB a=60  b=57  len=3 data=[6,0,6 ]
+  #5 | tag=3 op=AND a=58  b=111 len=4 data=[7,8,0,7 ]
+  #6 | tag=0 op=AND a=52  b=187 len=3 data=[7,4,1 ]
+Histogram over 2000 calls:
+  ADD =  971 ( 48.5%)  [exp 50.0%]
+  SUB =  511 ( 25.6%)  [exp 25.0%]
+  AND =  271 ( 13.6%)  [exp 12.5%]
+  OR  =  247 ( 12.3%)  [exp 12.5%]
+Inline constraint (op==SUB, a==50): ok=1 op=SUB a=50 b=12
+c_range OFF, with {a > 200}: ok=1 a=250
+c_range ON,  with {a > 200}: ok=0 (conflict! t.a stays 42)
+a.rand_mode(0), a=7, op==SUB: ok=1 a=7 b=3 (0 <= b <= 7)
+std::randomize dice = 3, $urandom_range(1,6) = 4
+- tb.sv:75: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 55.926 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

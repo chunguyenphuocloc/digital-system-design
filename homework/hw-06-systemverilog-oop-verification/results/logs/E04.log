@@ -1,0 +1,12 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/04_interface_clocking$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb add_if.sv adder.sv tb.sv && ./obj_dir_tb/Vtb
+=== Example 04: Interface & Clocking Block (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+t=35 ns | k=0 a=  0 b=  7 | sum=  7 out_valid=1 OK
+t=55 ns | k=1 a= 50 b= 27 | sum= 77 out_valid=1 OK
+t=75 ns | k=2 a=100 b= 47 | sum=147 out_valid=1 OK
+t=95 ns | k=3 a=150 b= 67 | sum=217 out_valid=1 OK
+t=115 ns | k=4 a=200 b= 87 | sum=287 out_valid=1 OK
+RESULT: errs = 0 -> PASS
+- tb.sv:57: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 115ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB

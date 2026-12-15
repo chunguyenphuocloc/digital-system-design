@@ -1,0 +1,8 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/F1_practice_P1_to_P6$ verilator --binary --timing --assert --coverage-user --top-module tb p1_busy_until_done.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== F1 P1: start |=> busy until_with done ===
+  cycle  6: P1_BUSY PASS (cover hit)
+  cycle 10: P1_BUSY FAIL (busy dropped before done)
+- p1_busy_until_done.sv:21: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 110ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

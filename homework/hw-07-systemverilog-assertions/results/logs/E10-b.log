@@ -1,0 +1,11 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/10_valid_ready_protocol$ verilator --binary --timing --assert --coverage-user --top-module tb tb.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000 +BAD
+=== Example 10: valid/ready Protocol in Interface (BAD=1) ===
+[225] %Error: tb.sv:17: Assertion failed in tb.sif.A_STABLE: A_STABLE: data changed while waiting (data=ee)
+-Info: tb.sv:17: Verilog $stop, ignored due to +verilator+error+limit
+[285] %Error: tb.sv:17: Assertion failed in tb.sif.A_STABLE: A_STABLE: data changed while waiting (data=88)
+[295] %Error: tb.sv:15: Assertion failed in tb.sif.A_HOLD: A_HOLD: valid dropped before ready
+SUMMARY: sent=12 received=12 C_STALL=6
+- tb.sv:92: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 450ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

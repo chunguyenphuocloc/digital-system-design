@@ -1,0 +1,26 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/03_implication$ verilator --binary --timing --assert --coverage-user --top-module tb tb_q3.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== Example 03: Implication & Vacuity (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+  cycle  1: P_OVERLAP pass (incl. vacuous!)
+drive cycle  2: a=0 b=0
+  cycle  2: P_OVERLAP pass (incl. vacuous!)
+drive cycle  3: a=1 b=1
+  cycle  3: P_OVERLAP pass (incl. vacuous!)
+  cycle  3: a |-> b  real pass
+drive cycle  4: a=1 b=0
+  cycle  4: a |-> b  FAIL
+  cycle  4: a |=> b  FAIL
+drive cycle  5: a=0 b=1
+  cycle  5: P_OVERLAP pass (incl. vacuous!)
+  cycle  5: a |=> b  real pass
+drive cycle  6: a=1 b=1
+  cycle  6: P_OVERLAP pass (incl. vacuous!)
+  cycle  6: a |-> b  real pass
+drive cycle  7: a=0 b=0
+  cycle  7: P_OVERLAP pass (incl. vacuous!)
+  cycle  7: a |=> b  FAIL
+  cycle  8: P_OVERLAP pass (incl. vacuous!)
+  cycle  9: P_OVERLAP pass (incl. vacuous!)
+- tb_q3.sv:37: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 90ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

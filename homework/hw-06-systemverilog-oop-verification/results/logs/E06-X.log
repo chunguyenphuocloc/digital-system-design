@@ -1,0 +1,11 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/06_inheritance_polymorphism$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb_exp.sv && ./obj_dir_tb/Vtb
+=== Example 06: Inheritance & Polymorphism (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+id=0 | kind=Add  | a=169 b=2   | expected=171
+id=1 | kind=Add  | a=242 b=171 | expected=71 
+id=2 | kind=Add  | a=55  b=217 | expected=273
+$cast(e, list[2]) SUCCEEDED: id=2 kind=Err inject_error=1
+$cast(e, list[1]) FAILED as expected (list[1] is SubTransaction, not ErrTransaction)
+- tb_exp.sv:79: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.040 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

@@ -1,0 +1,13 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/07_sequence_operators$ verilator --binary --timing --assert --coverage-user --top-module tb tb.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== Example 07: Sequence Operators (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+  cycle  3: C_OR match
+  cycle  4: C_FIRST match
+  cycle  4: C_INTER match
+  cycle  4: C_THR match
+  cycle  4: C_OR match
+  cycle  4: C_AND match
+matches: and=1 or=2 intersect=1 throughout=1 first_match=1
+- tb.sv:51: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 80ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

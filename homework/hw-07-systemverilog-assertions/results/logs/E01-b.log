@@ -1,0 +1,25 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/01_immediate_assertions$ verilator --binary --timing --assert --coverage-user --top-module tb +define+BUG designs.sv tb.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== Example 01: Immediate Assertions (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[268] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=87 q=77 r=255 exp=0
+-Info: tb.sv:53: Verilog $stop, ignored due to +verilator+error+limit
+[288] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=145 q=113 r=255 exp=0
+[291] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=153 q=47 r=255 exp=0
+[294] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=12 q=213 r=255 exp=0
+[300] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=205 q=3 r=255 exp=0
+[327] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=254 q=44 r=255 exp=0
+[334] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=229 q=160 r=255 exp=0
+[368] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=60 q=59 r=255 exp=0
+[370] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=102 q=146 r=255 exp=0
+[373] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=153 q=76 r=255 exp=0
+[388] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=30 q=186 r=255 exp=0
+[396] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=36 q=155 r=255 exp=0
+[410] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=109 q=92 r=255 exp=0
+[412] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=119 q=158 r=255 exp=0
+[441] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=179 q=174 r=255 exp=0
+[462] %Error: tb.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=171 q=5 r=255 exp=0
+[465] -Info: tb.sv:57: tb: info: inverter output is 0 as expected
+TOTAL: checks=712 errors=16 -> FAIL
+- tb.sv:61: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 465ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

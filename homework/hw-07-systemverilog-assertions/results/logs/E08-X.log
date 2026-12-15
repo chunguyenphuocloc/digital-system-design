@@ -1,0 +1,31 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/08_local_variables$ Q4 (4-stage pipe + ##4) / Q5 (3-stage pipe + ##2)
+[Q4: 4-stage pipeline with ##4]
+=== Example 08: Local Variables in Pipeline (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+sent 20 transfers, errors = 0 -> PASS
+- tb_q4.sv:37: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 380ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Q5: original 3-stage pipeline with ##2]
+=== Example 08: Local Variables in Pipeline (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[55] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=55 ns: pipeline output 1 wrong
+-Info: tb_q5.sv:20: Verilog $stop, ignored due to +verilator+error+limit
+[65] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=65 ns: pipeline output 16 wrong
+[85] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=85 ns: pipeline output 118 wrong
+[95] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=95 ns: pipeline output 169 wrong
+[115] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=115 ns: pipeline output 271 wrong
+[125] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=125 ns: pipeline output 322 wrong
+[145] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=145 ns: pipeline output 424 wrong
+[155] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=155 ns: pipeline output 475 wrong
+[175] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=175 ns: pipeline output 577 wrong
+[185] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=185 ns: pipeline output 628 wrong
+[205] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=205 ns: pipeline output 730 wrong
+[215] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=215 ns: pipeline output 13 wrong
+... (truncated) ...
+[335] %Error: tb_q5.sv:20: Assertion failed in tb.A_DATA: t=335 ns: pipeline output 625 wrong
+sent 20 transfers, errors = 20 -> FAIL
+- tb_q5.sv:37: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 380ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

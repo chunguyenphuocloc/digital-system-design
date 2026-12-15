@@ -1,0 +1,153 @@
+$ ./obj_dir_tb/Vtb +UVM_NO_RELNOTES +UVM_PHASE_TRACE
+UVM_INFO @ 0 ns: reporter [RNTST] Running test phase_test...
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'common' (id=111) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'common' (id=111) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.build' (id=114) Scheduled from phase common
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'common.build' (id=114) Starting phase
+UVM_INFO tb.sv(83) @ 0 ns: uvm_test_top [PHASE] build   (top-down)
+UVM_INFO tb.sv(59) @ 0 ns: uvm_test_top.e [PHASE] build   (top-down)
+UVM_INFO tb.sv(38) @ 0 ns: uvm_test_top.e.agt [PHASE] build   (top-down)
+UVM_INFO tb.sv(11) @ 0 ns: uvm_test_top.e.agt.drv [PHASE] build   (top-down)
+UVM_INFO tb.sv(11) @ 0 ns: uvm_test_top.e.agt.mon [PHASE] build   (top-down)
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'common.build' (id=114) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.connect' (id=117) Scheduled from phase common.build
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'common.connect' (id=117) Starting phase
+UVM_INFO tb.sv(15) @ 0 ns: uvm_test_top.e.agt.drv [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(15) @ 0 ns: uvm_test_top.e.agt.mon [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(44) @ 0 ns: uvm_test_top.e.agt [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(64) @ 0 ns: uvm_test_top.e [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(88) @ 0 ns: uvm_test_top [PHASE] connect (bottom-up)
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'common.connect' (id=117) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.end_of_elaboration' (id=120) Scheduled from phase common.connect
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'common.end_of_elaboration' (id=120) Starting phase
+UVM_INFO tb.sv(67) @ 0 ns: uvm_test_top.e [PHASE] end_of_elaboration
+UVM_INFO C:/uvm-verilator/src\base\uvm_root.svh(640) @ 0 ns: reporter [UVMTOP] UVM testbench topology:
+---------------------------------------
+Name            Type        Size  Value
+---------------------------------------
+<unnamed>       uvm_root    -     @61  
+  uvm_test_top  phase_test  -     @110 
+    e           env         -     @165 
+      agt       agent       -     @177 
+        drv     leaf        -     @190 
+        mon     leaf        -     @199 
+---------------------------------------
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "uvm_test_top" of the component "uvm_test_top" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "e" of the component "uvm_test_top.e" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "agt" of the component "uvm_test_top.e.agt" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "drv" of the component "uvm_test_top.e.agt.drv" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "mon" of the component "uvm_test_top.e.agt.mon" violates the uvm component name constraints
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'common.end_of_elaboration' (id=120) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.start_of_simulation' (id=123) Scheduled from phase common.end_of_elaboration
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'common.start_of_simulation' (id=123) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'common.start_of_simulation' (id=123) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm' (id=68) Scheduled from phase common.start_of_simulation
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.run' (id=126) Scheduled from phase common.start_of_simulation
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm' (id=68) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'common.run' (id=126) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm' (id=68) Completed phase
+UVM_INFO tb.sv(20) @ 0 ns: uvm_test_top.e.agt.drv [PHASE] run     starts (all run_phase tasks run in parallel)
+UVM_INFO tb.sv(20) @ 0 ns: uvm_test_top.e.agt.mon [PHASE] run     starts (all run_phase tasks run in parallel)
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched' (id=70) Scheduled from phase uvm
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched' (id=70) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched' (id=70) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_reset' (id=73) Scheduled from phase uvm.uvm_sched
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_reset' (id=73) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_reset' (id=73) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_reset' (id=73) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.reset' (id=76) Scheduled from phase uvm.uvm_sched.pre_reset
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.reset' (id=76) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.reset' (id=76) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.reset' (id=76) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_reset' (id=79) Scheduled from phase uvm.uvm_sched.reset
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_reset' (id=79) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_reset' (id=79) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_reset' (id=79) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_configure' (id=82) Scheduled from phase uvm.uvm_sched.post_reset
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_configure' (id=82) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_configure' (id=82) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_configure' (id=82) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.configure' (id=85) Scheduled from phase uvm.uvm_sched.pre_configure
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.configure' (id=85) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.configure' (id=85) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.configure' (id=85) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_configure' (id=88) Scheduled from phase uvm.uvm_sched.configure
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_configure' (id=88) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_configure' (id=88) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_configure' (id=88) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_main' (id=91) Scheduled from phase uvm.uvm_sched.post_configure
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_main' (id=91) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_main' (id=91) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_main' (id=91) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.main' (id=94) Scheduled from phase uvm.uvm_sched.pre_main
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.main' (id=94) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.main' (id=94) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.main' (id=94) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_main' (id=97) Scheduled from phase uvm.uvm_sched.main
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_main' (id=97) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_main' (id=97) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_main' (id=97) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_shutdown' (id=100) Scheduled from phase uvm.uvm_sched.post_main
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_shutdown' (id=100) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_shutdown' (id=100) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_shutdown' (id=100) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.shutdown' (id=103) Scheduled from phase uvm.uvm_sched.pre_shutdown
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.shutdown' (id=103) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.shutdown' (id=103) No objections raised, skipping phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 0 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.shutdown' (id=103) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 0 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_shutdown' (id=106) Scheduled from phase uvm.uvm_sched.shutdown
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 0 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_shutdown' (id=106) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1478) @ 0 ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_shutdown' (id=106) No objections raised, skipping phase
+UVM_INFO tb.sv(22) @ 11 ns: uvm_test_top.e.agt.drv [PHASE] run     done
+UVM_INFO tb.sv(22) @ 17 ns: uvm_test_top.e.agt.mon [PHASE] run     done
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'common.run' (id=126) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_shutdown' (id=106) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 17 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.extract' (id=129) Scheduled from phase common.run
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 17 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched_end' (id=71) Scheduled from phase uvm.uvm_sched.post_shutdown
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 17 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched_end' (id=71) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched_end' (id=71) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 17 ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_end' (id=69) Scheduled from phase uvm.uvm_sched_end
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 17 ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_end' (id=69) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_end' (id=69) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 17 ns: reporter [PH/TRC/STRT] Phase 'common.extract' (id=129) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'common.extract' (id=129) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 17 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.check' (id=132) Scheduled from phase common.extract
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 17 ns: reporter [PH/TRC/STRT] Phase 'common.check' (id=132) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'common.check' (id=132) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 17 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.report' (id=135) Scheduled from phase common.check
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 17 ns: reporter [PH/TRC/STRT] Phase 'common.report' (id=135) Starting phase
+UVM_INFO tb.sv(26) @ 17 ns: uvm_test_top.e.agt.drv [PHASE] report
+UVM_INFO tb.sv(26) @ 17 ns: uvm_test_top.e.agt.mon [PHASE] report
+UVM_INFO tb.sv(47) @ 17 ns: uvm_test_top.e.agt [PHASE] report
+UVM_INFO tb.sv(71) @ 17 ns: uvm_test_top.e [PHASE] report
+UVM_INFO tb.sv(91) @ 17 ns: uvm_test_top [PHASE] report
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'common.report' (id=135) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 17 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.final' (id=138) Scheduled from phase common.report
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 17 ns: reporter [PH/TRC/STRT] Phase 'common.final' (id=138) Starting phase
+UVM_INFO tb.sv(94) @ 17 ns: uvm_test_top [PHASE] final
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'common.final' (id=138) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1705) @ 17 ns: reporter [PH/TRC/SCHEDULED] Phase 'common.common_end' (id=112) Scheduled from phase common.final
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1382) @ 17 ns: reporter [PH/TRC/STRT] Phase 'common.common_end' (id=112) Starting phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_phase.svh(1666) @ 17 ns: reporter [PH/TRC/DONE] Phase 'common.common_end' (id=112) Completed phase
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 17 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  115
+UVM_WARNING :    5
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PH/TRC/DONE]    27
+[PH/TRC/SCHEDULED]    26
+[PH/TRC/SKIP]    12
+[PH/TRC/STRT]    27
+[PHASE]    21
+[RNTST]     1
+[UVM/COMP/NAME]     5
+[UVMTOP]     1
+
+- C:/uvm-verilator/src\base\uvm_root.svh:585: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 17ns; walltime 0.013 s; speed 1.322 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 12 MB

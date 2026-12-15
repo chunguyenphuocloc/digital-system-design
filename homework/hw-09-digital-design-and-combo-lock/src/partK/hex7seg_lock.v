@@ -1,0 +1,27 @@
+`timescale 1ns/1ps
+// Active-low 7-segment decoder supporting 0..9, '-' (4'hA), 'P' (4'hB), 'E' (4'hC), 'n' (4'hD), blank (4'hF)
+module hex7seg_lock (
+    input      [3:0] code,
+    output reg [6:0] seg
+);
+    always @(*) begin
+        case (code)
+            4'h0: seg = 7'b1000000; // 0 / O
+            4'h1: seg = 7'b1111001; // 1
+            4'h2: seg = 7'b0100100; // 2
+            4'h3: seg = 7'b0110000; // 3
+            4'h4: seg = 7'b0011001; // 4
+            4'h5: seg = 7'b0010010; // 5
+            4'h6: seg = 7'b0000010; // 6
+            4'h7: seg = 7'b1111000; // 7
+            4'h8: seg = 7'b0000000; // 8
+            4'h9: seg = 7'b0010000; // 9
+            4'hA: seg = 7'b0111111; // '-' dash
+            4'hB: seg = 7'b0001100; // 'P'
+            4'hC: seg = 7'b0000110; // 'E'
+            4'hD: seg = 7'b0101011; // 'n'
+            4'hE: seg = 7'b0101111; // 'r'
+            default: seg = 7'b1111111; // blank
+        endcase
+    end
+endmodule

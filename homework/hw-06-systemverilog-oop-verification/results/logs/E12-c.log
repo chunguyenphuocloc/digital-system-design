@@ -1,0 +1,32 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/12_layered_tb_fifo$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb_top +define+BUG_FULL fifo_if.sv fifo_pkg.sv fifo.sv tb_top.sv && ./obj_dir_tb_top/Vtb_top
+=== Example 12: Layered FIFO Testbench (fill / random / drain) ===
+  FLAG ERR t=125 | wr=1 rd=1 | DUT(full=0 empty=0 cnt=4) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=135 | wr=1 rd=1 | DUT(full=0 empty=0 cnt=4) EXP(full=0 empty=0 cnt=3)
+  FLAG ERR t=145 | wr=1 rd=0 | DUT(full=0 empty=0 cnt=4) EXP(full=0 empty=0 cnt=3)
+  FLAG ERR t=155 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=165 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=175 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=185 | wr=0 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=195 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=205 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=215 | wr=1 rd=1 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  DATA ERR t=215 | DUT dout=8b EXP=eb (model.size=3)
+  FLAG ERR t=225 | wr=1 rd=0 | DUT(full=0 empty=0 cnt=4) EXP(full=0 empty=0 cnt=3)
+  FLAG ERR t=235 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=245 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=255 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=265 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=275 | wr=0 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=285 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=295 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+  FLAG ERR t=305 | wr=1 rd=0 | DUT(full=1 empty=0 cnt=5) EXP(full=1 empty=0 cnt=4)
+----------------------------------------------------------------
+ FIFO Scoreboard Report (Chu Nguyen Phuoc Loc - EEEEIU22029)
+   writes=130  reads=130  remaining=0  hit_full=103  hit_empty=94
+   flag_errs=211  data_errs=66
+   TEST FAILED
+----------------------------------------------------------------
+- tb_top.sv:27: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 4us; walltime 2.086 s; speed 1.935 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 6 MB

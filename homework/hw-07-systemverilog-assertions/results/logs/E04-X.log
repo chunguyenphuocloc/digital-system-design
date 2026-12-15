@@ -1,0 +1,13 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/04_delays_repetition$ verilator --binary --timing --assert --coverage-user --top-module tb tb_q4.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== Example 04: Delays & Consecutive Repetition (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+  cycle  4: C_RANGE PASS
+  cycle  4: C_FIXED PASS
+  cycle  6: C_CONSEC PASS
+  cycle 11: FIXED FAIL
+  cycle 12: RANGE FAIL
+  cycle 12: CONSEC FAIL
+  cycle 17: C_BUSY2 PASS (2 busy cycles followed by done)
+- tb_q4.sv:62: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 170ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

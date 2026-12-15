@@ -1,0 +1,12 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/11_layered_tb_alu$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb_top alu_if.sv alu_pkg.sv alu.sv tb_top.sv && ./obj_dir_tb_top/Vtb_top +NUM=300
+=== Example 11: Layered ALU Testbench (NUM=300) ===
+----------------------------------------------------------------
+ ALU Scoreboard Report (Chu Nguyen Phuoc Loc - EEEEIU22029)
+   checked=300  passed=300  failed=0  pending=0
+   coverage: total=100.0%  op=100.0%  a=100.0%  b=100.0%  op_x_a=100.0%
+   TEST PASSED
+----------------------------------------------------------------
+- tb_top.sv:28: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 6us; walltime 1.765 s; speed 3.424 us/s
+- Verilator: cpu 0.031 s on 1 threads; allocated 7 MB

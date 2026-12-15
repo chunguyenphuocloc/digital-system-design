@@ -1,0 +1,28 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/04_interface_clocking$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb add_if_exp.sv adder.sv tb.sv && ./obj_dir_tb/Vtb
+--- Part 2 (2nd @(vif.cb) removed) ---
+verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb add_if.sv adder.sv tb_exp.sv && ./obj_dir_tb/Vtb
+[Part 1: output #0]
+=== Example 04: Interface & Clocking Block (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+t=35 ns | k=0 a=  0 b=  7 | sum=  7 out_valid=1 OK
+t=55 ns | k=1 a= 50 b= 27 | sum= 77 out_valid=1 OK
+t=75 ns | k=2 a=100 b= 47 | sum=147 out_valid=1 OK
+t=95 ns | k=3 a=150 b= 67 | sum=217 out_valid=1 OK
+t=115 ns | k=4 a=200 b= 87 | sum=287 out_valid=1 OK
+RESULT: errs = 0 -> PASS
+- tb.sv:57: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 115ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB
+
+[Part 2: 2nd @(vif.cb) removed]
+=== Example 04: Interface & Clocking Block (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+t=25 ns | k=0 a=  0 b=  7 | MISMATCH out_valid=0 sum=  0 (exp=  7)
+t=35 ns | k=1 a= 50 b= 27 | MISMATCH out_valid=1 sum=  7 (exp= 77)
+t=45 ns | k=2 a=100 b= 47 | MISMATCH out_valid=1 sum= 77 (exp=147)
+t=55 ns | k=3 a=150 b= 67 | MISMATCH out_valid=1 sum=147 (exp=217)
+t=65 ns | k=4 a=200 b= 87 | MISMATCH out_valid=1 sum=217 (exp=287)
+RESULT: errs = 5 -> FAIL
+- tb_exp.sv:57: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 65ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB

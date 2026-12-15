@@ -1,0 +1,35 @@
+$ ./obj_dir_tb/Vtb +UVM_NO_RELNOTES +UVM_TESTNAME=wrong_test
+UVM_WARNING @ 0 ns: reporter [BDTYP] Cannot create a component of type 'wrong_test' because it is not registered with the factory.
+UVM_FATAL @ 0 ns: reporter [INVTST] Requested test from command line +UVM_TESTNAME=wrong_test not found.
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 0 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    0
+UVM_WARNING :    1
+UVM_ERROR :    0
+UVM_FATAL :    1
+** Report counts by id
+[BDTYP]     1
+[INVTST]     1
+
+- C:/uvm-verilator/src\base\uvm_root.svh:161: Verilog $finish
+UVM_FATAL @ 0 ns: reporter [NOCOMP] No components instantiated. You must either instantiate at least one component before calling run_test or use run_test to do so. To run a test using run_test, use +UVM_TESTNAME or supply the test name in the argument to run_test(). Exiting simulation.
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 0 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    1
+UVM_WARNING :    1
+UVM_ERROR :    0
+UVM_FATAL :    2
+** Report counts by id
+[BDTYP]     1
+[INVTST]     1
+[NOCOMP]     1
+[UVM/REPORT/SERVER]     1
+
+- C:/uvm-verilator/src\base\uvm_root.svh:161: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.004 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 10 MB

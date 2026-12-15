@@ -1,0 +1,12 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/03_procedural$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb counter.sv tb.sv && ./obj_dir_tb/Vtb
+=== Example 03: Procedural Code (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+t=16 ns | reset    | count=0  | at_max=0 | errs=0
+t=66 ns | 4x up    | count=4  | at_max=0 | errs=0
+t=186 ns | 16x up   | count=0  | at_max=0 | errs=0
+t=206 ns | down     | count=14 | at_max=0 | errs=0
+t=226 ns | hold     | count=14 | at_max=0 | errs=0
+RESULT: errs = 0 -> PASS
+- tb.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 226ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB

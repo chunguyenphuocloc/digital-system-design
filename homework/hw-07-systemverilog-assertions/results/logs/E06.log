@@ -1,0 +1,23 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/06_disable_iff_reset$ verilator --binary --timing --assert --coverage-user --top-module tb tb.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== Example 06: disable iff and Reset (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+cycle  1 | rst=1 en=0 q= 0
+cycle  2 | rst=1 en=0 q= 0
+cycle  3 | rst=0 en=1 q= 0
+  cycle  3: cover: reset released, q = 0
+cycle  4 | rst=0 en=1 q= 1
+cycle  5 | rst=0 en=1 q= 2
+cycle  6 | rst=0 en=1 q= 3
+cycle  7 | rst=0 en=1 q= 4
+cycle  8 | rst=0 en=1 q= 5
+cycle  9 | rst=1 en=1 q= 0
+  cycle  9: P_NO_RST FAIL (q=0, $past(q)=5, rst=1)
+cycle 10 | rst=0 en=1 q= 0
+  cycle 10: cover: reset released, q = 0
+  cycle 10: P_NO_RST FAIL (q=0, $past(q)=0, rst=0)
+cycle 11 | rst=0 en=1 q= 1
+cycle 12 | rst=0 en=1 q= 2
+SUMMARY: P_NO_RST fails=2, P_RST fails=0
+- tb.sv:55: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 120ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

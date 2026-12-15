@@ -1,0 +1,18 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/01_immediate_assertions$ verilator --binary --timing --assert --coverage-user --top-module tb designs.sv tb_q5.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+--- Q6 ($fatal on BUG) ---
+verilator --binary --timing --assert --coverage-user --top-module tb +define+BUG designs.sv tb_q6.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+[Q5: checks > 1000]
+=== Example 01: Immediate Assertions (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[465] -Info: tb_q5.sv:57: tb: info: inverter output is 0 as expected
+[465] %Warning: tb_q5.sv:58: tb: only 728 checks were done
+TOTAL: checks=728 errors=0 -> PASS
+- tb_q5.sv:61: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 465ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Q6: $fatal(1, ...) with +define+BUG]
+=== Example 01: Immediate Assertions (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+[268] %Fatal: tb_q6.sv:53: Assertion failed in tb.unnamedblk4.ALU: alu op=5 p=87 q=77 r=255 exp=0
+%Error: tb_q6.sv:53: Verilog $stop
+Aborting...

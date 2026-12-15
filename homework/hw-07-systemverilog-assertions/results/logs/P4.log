@@ -1,0 +1,8 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/F1_practice_P1_to_P6$ verilator --binary --timing --assert --coverage-user --top-module tb p4_illegal_state.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== F1 P4: state != 2'b11 ===
+  cycle  6: P4_STATE PASS (legal state 2'b10 covered)
+  cycle  7: P4_STATE FAIL (illegal state=11)
+- p4_illegal_state.sv:22: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 70ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

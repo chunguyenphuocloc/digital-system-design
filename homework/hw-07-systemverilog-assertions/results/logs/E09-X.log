@@ -1,0 +1,19 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/09_fifo_checker_bind$ Q5 (directed 4-write fast fill) & Q6 (fifo_order_sva bound to fifo)
+[Q5: directed 4-write burst from empty]
+=== Example 09: FIFO Checker via bind (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+SCOREBOARD: writes=133 reads=133 data_errs=0
+- tb_q5.sv:66: Verilog $finish
+COVER: full reached 24, fast fill 1, wr_full 38, rd_empty 15, simul 55
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 3us; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Q6: fifo_order_sva data-integrity checker bound to fifo]
+=== Example 09: FIFO Checker via bind (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+SCOREBOARD: writes=133 reads=133 data_errs=0
+- tb_q6.sv:67: Verilog $finish
+COVER: full reached 24, fast fill 1, wr_full 38, rd_empty 15, simul 55
+A_ORDER: 133 writes, 133 reads checked
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 3us; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

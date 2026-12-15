@@ -1,0 +1,18 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/01_data_types$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb_exp.sv && ./obj_dir_tb/Vtb
+=== Example 01: Data Types (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+l4 = 1010 (4-state), b4 = 1010 (2-state)
+8'hFF as byte (signed) = -1, as byte unsigned = 255
+widths (bits): byte=8 shortint=16 int=32 longint=64
+byte 127 + 1 = -128
+enum step 0: IDLE (0)
+enum step 1: READ (1)
+enum step 2: WRITE (2)
+enum step 3: DONE (3)
+instr (packed struct {opcode, data}) = 3ca (12 bits)
+name = systemverilog, len = 13, upper = SYSTEMVERILOG
+name.substr(0, 5) = system
+concat {name, "_tb"} = systemverilog_tb
+- tb_exp.sv:48: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB

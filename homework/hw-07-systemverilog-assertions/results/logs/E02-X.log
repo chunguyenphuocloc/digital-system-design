@@ -1,0 +1,47 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/02_concurrent_basics$ Q3 (gnt without req) / Q4 (req instead of $rose) / Q5 (##[1:5])
+[Q3: NO_GNT_WITHOUT_REQ violation]
+=== Example 02: Concurrent Basics (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+cycle  3: req rises (gnt after 1 cycles)
+cycle  4: handshake completed (cover)
+cycle  8: req rises (gnt after 3 cycles)
+cycle 11: handshake completed (cover)
+cycle 15: req rises (gnt after 5 cycles)
+cycle 18: REQ_GNT FAILED (no gnt within 1..3 cycles)
+cycle 24: NO_GNT_WITHOUT_REQ FAILED (gnt without req)
+SUMMARY: covers=2 failures=2
+- tb_q3.sv:41: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 260ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Q4: req |-> ##[1:3] gnt (level instead of $rose)]
+=== Example 02: Concurrent Basics (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+cycle  3: req rises (gnt after 1 cycles)
+cycle  4: handshake completed (cover)
+cycle  7: REQ_GNT FAILED (no gnt within 1..3 cycles)
+cycle  8: req rises (gnt after 3 cycles)
+cycle 11: handshake completed (cover)
+cycle 14: REQ_GNT FAILED (no gnt within 1..3 cycles)
+cycle 15: req rises (gnt after 5 cycles)
+cycle 18: REQ_GNT FAILED (no gnt within 1..3 cycles)
+cycle 19: REQ_GNT FAILED (no gnt within 1..3 cycles)
+cycle 23: REQ_GNT FAILED (no gnt within 1..3 cycles)
+SUMMARY: covers=2 failures=5
+- tb_q4.sv:39: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 240ns; walltime 0.001 s; speed 236.521 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Q5: window ##[1:5]]
+=== Example 02: Concurrent Basics (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+cycle  3: req rises (gnt after 1 cycles)
+cycle  4: handshake completed (cover)
+cycle  8: req rises (gnt after 3 cycles)
+cycle 11: handshake completed (cover)
+cycle 15: req rises (gnt after 5 cycles)
+cycle 20: handshake completed (cover)
+SUMMARY: covers=3 failures=0
+- tb_q5.sv:39: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 240ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

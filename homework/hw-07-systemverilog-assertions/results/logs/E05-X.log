@@ -1,0 +1,56 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/05_sampled_value_functions$ verilator --binary --timing --assert --coverage-user --top-module tb fsm.sv tb_q5.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+--- With +define+BUG ---
+verilator --binary --timing --assert --coverage-user --top-module tb +define+BUG fsm.sv tb_q5.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+[Correct FSM + A_R2G]
+=== Example 05: Sampled-Value Functions (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+t= 25 ns | light=001 (R=0 Y=0 G=1) timer=0
+t= 85 ns | light=010 (R=0 Y=1 G=0) timer=0
+t=105 ns | light=100 (R=1 Y=0 G=0) timer=0
+t=135 ns | light=001 (R=0 Y=0 G=1) timer=0
+t=175 ns | light=010 (R=0 Y=1 G=0) timer=0
+t=195 ns | light=100 (R=1 Y=0 G=0) timer=0
+t=225 ns | light=001 (R=0 Y=0 G=1) timer=0
+t=285 ns | light=010 (R=0 Y=1 G=0) timer=0
+t=305 ns | light=100 (R=1 Y=0 G=0) timer=0
+t=335 ns | light=001 (R=0 Y=0 G=1) timer=0
+t=385 ns | light=010 (R=0 Y=1 G=0) timer=0
+t=405 ns | light=100 (R=1 Y=0 G=0) timer=0
+SUMMARY: assertion errors = 0 -> PASS
+- tb_q5.sv:52: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 420ns; walltime 0.016 s; speed 26.447 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
+
+[Buggy FSM (+define+BUG) + A_R2G]
+=== Example 05: Sampled-Value Functions (Chu Nguyen Phuoc Loc - EEEEIU22029) ===
+t= 25 ns | light=001 (R=0 Y=0 G=1) timer=0
+t= 85 ns | light=010 (R=0 Y=1 G=0) timer=0
+[105] %Error: tb_q5.sv:17: Assertion failed in tb.A_ONEHOT: A_ONEHOT: light=110 not one-hot
+-Info: tb_q5.sv:17: Verilog $stop, ignored due to +verilator+error+limit
+[105] %Error: tb_q5.sv:31: Assertion failed in tb.A_COUNT: A_COUNT: countones(light)=2 light=110
+[105] %Error: tb_q5.sv:23: Assertion failed in tb.A_YLEN: A_YLEN: yellow duration != 2 cycles, light=110
+t=105 ns | light=110 (R=1 Y=1 G=0) timer=0
+[115] %Error: tb_q5.sv:25: Assertion failed in tb.A_STABLE: A_STABLE: red changed early, light=001 timer=0
+t=115 ns | light=001 (R=0 Y=0 G=1) timer=0
+t=175 ns | light=010 (R=0 Y=1 G=0) timer=0
+t=195 ns | light=100 (R=1 Y=0 G=0) timer=0
+t=225 ns | light=001 (R=0 Y=0 G=1) timer=0
+t=285 ns | light=010 (R=0 Y=1 G=0) timer=0
+[305] %Error: tb_q5.sv:17: Assertion failed in tb.A_ONEHOT: A_ONEHOT: light=110 not one-hot
+[305] %Error: tb_q5.sv:31: Assertion failed in tb.A_COUNT: A_COUNT: countones(light)=2 light=110
+[305] %Error: tb_q5.sv:23: Assertion failed in tb.A_YLEN: A_YLEN: yellow duration != 2 cycles, light=110
+t=305 ns | light=110 (R=1 Y=1 G=0) timer=0
+[315] %Error: tb_q5.sv:25: Assertion failed in tb.A_STABLE: A_STABLE: red changed early, light=001 timer=0
+t=315 ns | light=001 (R=0 Y=0 G=1) timer=0
+t=365 ns | light=010 (R=0 Y=1 G=0) timer=0
+[385] %Error: tb_q5.sv:17: Assertion failed in tb.A_ONEHOT: A_ONEHOT: light=110 not one-hot
+[385] %Error: tb_q5.sv:31: Assertion failed in tb.A_COUNT: A_COUNT: countones(light)=2 light=110
+[385] %Error: tb_q5.sv:23: Assertion failed in tb.A_YLEN: A_YLEN: yellow duration != 2 cycles, light=110
+t=385 ns | light=110 (R=1 Y=1 G=0) timer=0
+[395] %Error: tb_q5.sv:25: Assertion failed in tb.A_STABLE: A_STABLE: red changed early, light=001 timer=0
+t=395 ns | light=001 (R=0 Y=0 G=1) timer=0
+SUMMARY: assertion errors = 12 -> FAIL
+- tb_q5.sv:52: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 420ns; walltime 0.000 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

@@ -1,0 +1,240 @@
+$ ./obj_dir_tb_top/Vtb_top +UVM_NO_RELNOTES +UVM_TESTNAME=alu_full_test +UVM_VERBOSITY=UVM_HIGH
+UVM_INFO @ 0 ns: reporter [RNTST] Running test alu_full_test...
+UVM_INFO C:/uvm-verilator/src\base\uvm_root.svh(640) @ 0 ns: reporter [UVMTOP] UVM testbench topology:
+----------------------------------------------------------------
+Name                         Type                    Size  Value
+----------------------------------------------------------------
+<unnamed>                    uvm_root                -     @62  
+  uvm_test_top               alu_full_test           -     @116 
+    env                      alu_env                 -     @161 
+      agt                    alu_agent               -     @171 
+        drv                  alu_driver              -     @356 
+          rsp_port           uvm_analysis_port       -     @375 
+          seq_item_port      uvm_seq_item_pull_port  -     @365 
+        mon                  alu_monitor             -     @210 
+          ap                 uvm_analysis_port       -     @392 
+        sqr                  uvm_sequencer           -     @219 
+          rsp_export         uvm_analysis_export     -     @228 
+          seq_item_export    uvm_seq_item_pull_imp   -     @346 
+          arbitration_queue  array                   0     -    
+          lock_queue         array                   0     -    
+          num_last_reqs      integral                32    'd1  
+          num_last_rsps      integral                32    'd1  
+      cov                    alu_coverage            -     @189 
+        analysis_imp         uvm_analysis_imp        -     @198 
+      scb                    alu_scoreboard          -     @180 
+        imp                  uvm_analysis_imp        -     @408 
+----------------------------------------------------------------
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "uvm_test_top" of the component "uvm_test_top" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "env" of the component "uvm_test_top.env" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "agt" of the component "uvm_test_top.env.agt" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "drv" of the component "uvm_test_top.env.agt.drv" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "rsp_port" of the component "uvm_test_top.env.agt.drv.rsp_port" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "seq_item_port" of the component "uvm_test_top.env.agt.drv.seq_item_port" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "mon" of the component "uvm_test_top.env.agt.mon" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "ap" of the component "uvm_test_top.env.agt.mon.ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "sqr" of the component "uvm_test_top.env.agt.sqr" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "req_fifo" of the component "uvm_test_top.env.agt.sqr.req_fifo" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "get_ap" of the component "uvm_test_top.env.agt.sqr.req_fifo.get_ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "get_peek_export" of the component "uvm_test_top.env.agt.sqr.req_fifo.get_peek_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "put_ap" of the component "uvm_test_top.env.agt.sqr.req_fifo.put_ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "put_export" of the component "uvm_test_top.env.agt.sqr.req_fifo.put_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "rsp_export" of the component "uvm_test_top.env.agt.sqr.rsp_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "seq_item_export" of the component "uvm_test_top.env.agt.sqr.seq_item_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "sqr_rsp_analysis_fifo" of the component "uvm_test_top.env.agt.sqr.sqr_rsp_analysis_fifo" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "analysis_export" of the component "uvm_test_top.env.agt.sqr.sqr_rsp_analysis_fifo.analysis_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "get_ap" of the component "uvm_test_top.env.agt.sqr.sqr_rsp_analysis_fifo.get_ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "get_peek_export" of the component "uvm_test_top.env.agt.sqr.sqr_rsp_analysis_fifo.get_peek_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "put_ap" of the component "uvm_test_top.env.agt.sqr.sqr_rsp_analysis_fifo.put_ap" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "put_export" of the component "uvm_test_top.env.agt.sqr.sqr_rsp_analysis_fifo.put_export" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "cov" of the component "uvm_test_top.env.cov" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "analysis_imp" of the component "uvm_test_top.env.cov.analysis_imp" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "scb" of the component "uvm_test_top.env.scb" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "imp" of the component "uvm_test_top.env.scb.imp" violates the uvm component name constraints
+UVM_INFO alu_pkg.sv(207) @ 45 ns: uvm_test_top.env.scb [SCB] PASS ADD a=24  b=176 result=200
+UVM_INFO alu_pkg.sv(207) @ 65 ns: uvm_test_top.env.scb [SCB] PASS SUB a=182 b=222 result=472
+UVM_INFO alu_pkg.sv(207) @ 85 ns: uvm_test_top.env.scb [SCB] PASS AND a=154 b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 105 ns: uvm_test_top.env.scb [SCB] PASS AND a=74  b=73  result=72 
+UVM_INFO alu_pkg.sv(207) @ 125 ns: uvm_test_top.env.scb [SCB] PASS SUB a=160 b=58  result=102
+UVM_INFO alu_pkg.sv(207) @ 145 ns: uvm_test_top.env.scb [SCB] PASS ADD a=170 b=87  result=257
+UVM_INFO alu_pkg.sv(207) @ 165 ns: uvm_test_top.env.scb [SCB] PASS SUB a=42  b=107 result=447
+UVM_INFO alu_pkg.sv(207) @ 185 ns: uvm_test_top.env.scb [SCB] PASS ADD a=238 b=121 result=359
+UVM_INFO alu_pkg.sv(207) @ 205 ns: uvm_test_top.env.scb [SCB] PASS AND a=146 b=84  result=16 
+UVM_INFO alu_pkg.sv(207) @ 225 ns: uvm_test_top.env.scb [SCB] PASS SUB a=248 b=15  result=233
+UVM_INFO alu_pkg.sv(207) @ 245 ns: uvm_test_top.env.scb [SCB] PASS ADD a=192 b=112 result=304
+UVM_INFO alu_pkg.sv(207) @ 265 ns: uvm_test_top.env.scb [SCB] PASS AND a=169 b=151 result=129
+UVM_INFO alu_pkg.sv(207) @ 285 ns: uvm_test_top.env.scb [SCB] PASS ADD a=121 b=63  result=184
+UVM_INFO alu_pkg.sv(207) @ 305 ns: uvm_test_top.env.scb [SCB] PASS OR  a=29  b=12  result=29 
+UVM_INFO alu_pkg.sv(207) @ 325 ns: uvm_test_top.env.scb [SCB] PASS OR  a=234 b=213 result=255
+UVM_INFO alu_pkg.sv(207) @ 345 ns: uvm_test_top.env.scb [SCB] PASS OR  a=182 b=152 result=190
+UVM_INFO alu_pkg.sv(207) @ 365 ns: uvm_test_top.env.scb [SCB] PASS OR  a=134 b=241 result=247
+UVM_INFO alu_pkg.sv(207) @ 385 ns: uvm_test_top.env.scb [SCB] PASS OR  a=44  b=179 result=191
+UVM_INFO alu_pkg.sv(207) @ 405 ns: uvm_test_top.env.scb [SCB] PASS OR  a=134 b=180 result=182
+UVM_INFO alu_pkg.sv(207) @ 425 ns: uvm_test_top.env.scb [SCB] PASS SUB a=54  b=33  result=21 
+UVM_INFO alu_pkg.sv(207) @ 445 ns: uvm_test_top.env.scb [SCB] PASS OR  a=186 b=151 result=191
+UVM_INFO alu_pkg.sv(207) @ 465 ns: uvm_test_top.env.scb [SCB] PASS SUB a=182 b=235 result=459
+UVM_INFO alu_pkg.sv(207) @ 485 ns: uvm_test_top.env.scb [SCB] PASS SUB a=180 b=9   result=171
+UVM_INFO alu_pkg.sv(207) @ 505 ns: uvm_test_top.env.scb [SCB] PASS AND a=122 b=52  result=48 
+UVM_INFO alu_pkg.sv(207) @ 525 ns: uvm_test_top.env.scb [SCB] PASS AND a=27  b=64  result=0  
+UVM_INFO alu_pkg.sv(207) @ 545 ns: uvm_test_top.env.scb [SCB] PASS SUB a=219 b=26  result=193
+UVM_INFO alu_pkg.sv(207) @ 565 ns: uvm_test_top.env.scb [SCB] PASS ADD a=91  b=148 result=239
+UVM_INFO alu_pkg.sv(207) @ 585 ns: uvm_test_top.env.scb [SCB] PASS ADD a=132 b=60  result=192
+UVM_INFO alu_pkg.sv(207) @ 605 ns: uvm_test_top.env.scb [SCB] PASS ADD a=180 b=172 result=352
+UVM_INFO alu_pkg.sv(207) @ 625 ns: uvm_test_top.env.scb [SCB] PASS ADD a=247 b=170 result=417
+UVM_INFO alu_pkg.sv(207) @ 645 ns: uvm_test_top.env.scb [SCB] PASS SUB a=149 b=218 result=443
+UVM_INFO alu_pkg.sv(207) @ 665 ns: uvm_test_top.env.scb [SCB] PASS SUB a=163 b=191 result=484
+UVM_INFO alu_pkg.sv(207) @ 685 ns: uvm_test_top.env.scb [SCB] PASS OR  a=167 b=224 result=231
+UVM_INFO alu_pkg.sv(207) @ 705 ns: uvm_test_top.env.scb [SCB] PASS AND a=230 b=184 result=160
+UVM_INFO alu_pkg.sv(207) @ 725 ns: uvm_test_top.env.scb [SCB] PASS ADD a=144 b=147 result=291
+UVM_INFO alu_pkg.sv(207) @ 745 ns: uvm_test_top.env.scb [SCB] PASS SUB a=72  b=96  result=488
+UVM_INFO alu_pkg.sv(207) @ 765 ns: uvm_test_top.env.scb [SCB] PASS ADD a=188 b=60  result=248
+UVM_INFO alu_pkg.sv(207) @ 785 ns: uvm_test_top.env.scb [SCB] PASS ADD a=182 b=51  result=233
+UVM_INFO alu_pkg.sv(207) @ 805 ns: uvm_test_top.env.scb [SCB] PASS SUB a=226 b=126 result=100
+UVM_INFO alu_pkg.sv(207) @ 825 ns: uvm_test_top.env.scb [SCB] PASS ADD a=157 b=0   result=157
+UVM_INFO alu_pkg.sv(207) @ 845 ns: uvm_test_top.env.scb [SCB] PASS SUB a=86  b=130 result=468
+UVM_INFO alu_pkg.sv(207) @ 865 ns: uvm_test_top.env.scb [SCB] PASS SUB a=35  b=164 result=383
+UVM_INFO alu_pkg.sv(207) @ 885 ns: uvm_test_top.env.scb [SCB] PASS ADD a=131 b=55  result=186
+UVM_INFO alu_pkg.sv(207) @ 905 ns: uvm_test_top.env.scb [SCB] PASS ADD a=82  b=156 result=238
+UVM_INFO alu_pkg.sv(207) @ 925 ns: uvm_test_top.env.scb [SCB] PASS AND a=146 b=111 result=2  
+UVM_INFO alu_pkg.sv(207) @ 945 ns: uvm_test_top.env.scb [SCB] PASS AND a=23  b=109 result=5  
+UVM_INFO alu_pkg.sv(207) @ 965 ns: uvm_test_top.env.scb [SCB] PASS ADD a=139 b=166 result=305
+UVM_INFO alu_pkg.sv(207) @ 985 ns: uvm_test_top.env.scb [SCB] PASS OR  a=231 b=81  result=247
+UVM_INFO alu_pkg.sv(207) @ 1005 ns: uvm_test_top.env.scb [SCB] PASS AND a=62  b=236 result=44 
+UVM_INFO alu_pkg.sv(207) @ 1025 ns: uvm_test_top.env.scb [SCB] PASS SUB a=23  b=228 result=307
+UVM_INFO alu_pkg.sv(207) @ 1045 ns: uvm_test_top.env.scb [SCB] PASS ADD a=114 b=101 result=215
+UVM_INFO alu_pkg.sv(207) @ 1065 ns: uvm_test_top.env.scb [SCB] PASS ADD a=153 b=186 result=339
+UVM_INFO alu_pkg.sv(207) @ 1085 ns: uvm_test_top.env.scb [SCB] PASS SUB a=19  b=113 result=418
+UVM_INFO alu_pkg.sv(207) @ 1105 ns: uvm_test_top.env.scb [SCB] PASS AND a=61  b=10  result=8  
+UVM_INFO alu_pkg.sv(207) @ 1125 ns: uvm_test_top.env.scb [SCB] PASS SUB a=185 b=159 result=26 
+UVM_INFO alu_pkg.sv(207) @ 1145 ns: uvm_test_top.env.scb [SCB] PASS OR  a=52  b=190 result=190
+UVM_INFO alu_pkg.sv(207) @ 1165 ns: uvm_test_top.env.scb [SCB] PASS AND a=39  b=194 result=2  
+UVM_INFO alu_pkg.sv(207) @ 1185 ns: uvm_test_top.env.scb [SCB] PASS OR  a=182 b=133 result=183
+UVM_INFO alu_pkg.sv(207) @ 1205 ns: uvm_test_top.env.scb [SCB] PASS AND a=0   b=57  result=0  
+UVM_INFO alu_pkg.sv(207) @ 1225 ns: uvm_test_top.env.scb [SCB] PASS ADD a=4   b=32  result=36 
+UVM_INFO alu_pkg.sv(207) @ 1245 ns: uvm_test_top.env.scb [SCB] PASS OR  a=134 b=190 result=190
+UVM_INFO alu_pkg.sv(207) @ 1265 ns: uvm_test_top.env.scb [SCB] PASS ADD a=251 b=98  result=349
+UVM_INFO alu_pkg.sv(207) @ 1285 ns: uvm_test_top.env.scb [SCB] PASS ADD a=190 b=82  result=272
+UVM_INFO alu_pkg.sv(207) @ 1305 ns: uvm_test_top.env.scb [SCB] PASS ADD a=186 b=9   result=195
+UVM_INFO alu_pkg.sv(207) @ 1325 ns: uvm_test_top.env.scb [SCB] PASS OR  a=175 b=103 result=239
+UVM_INFO alu_pkg.sv(207) @ 1345 ns: uvm_test_top.env.scb [SCB] PASS SUB a=11  b=122 result=401
+UVM_INFO alu_pkg.sv(207) @ 1365 ns: uvm_test_top.env.scb [SCB] PASS AND a=248 b=107 result=104
+UVM_INFO alu_pkg.sv(207) @ 1385 ns: uvm_test_top.env.scb [SCB] PASS ADD a=147 b=185 result=332
+UVM_INFO alu_pkg.sv(207) @ 1405 ns: uvm_test_top.env.scb [SCB] PASS SUB a=58  b=114 result=456
+UVM_INFO alu_pkg.sv(207) @ 1425 ns: uvm_test_top.env.scb [SCB] PASS AND a=185 b=124 result=56 
+UVM_INFO alu_pkg.sv(207) @ 1445 ns: uvm_test_top.env.scb [SCB] PASS ADD a=191 b=223 result=414
+UVM_INFO alu_pkg.sv(207) @ 1465 ns: uvm_test_top.env.scb [SCB] PASS AND a=188 b=32  result=32 
+UVM_INFO alu_pkg.sv(207) @ 1485 ns: uvm_test_top.env.scb [SCB] PASS SUB a=174 b=111 result=63 
+UVM_INFO alu_pkg.sv(207) @ 1505 ns: uvm_test_top.env.scb [SCB] PASS ADD a=148 b=58  result=206
+UVM_INFO alu_pkg.sv(207) @ 1525 ns: uvm_test_top.env.scb [SCB] PASS SUB a=250 b=95  result=155
+UVM_INFO alu_pkg.sv(207) @ 1545 ns: uvm_test_top.env.scb [SCB] PASS OR  a=160 b=78  result=238
+UVM_INFO alu_pkg.sv(207) @ 1565 ns: uvm_test_top.env.scb [SCB] PASS ADD a=81  b=114 result=195
+UVM_INFO alu_pkg.sv(207) @ 1585 ns: uvm_test_top.env.scb [SCB] PASS OR  a=176 b=169 result=185
+UVM_INFO alu_pkg.sv(207) @ 1605 ns: uvm_test_top.env.scb [SCB] PASS AND a=82  b=234 result=66 
+UVM_INFO alu_pkg.sv(207) @ 1625 ns: uvm_test_top.env.scb [SCB] PASS OR  a=7   b=236 result=239
+UVM_INFO alu_pkg.sv(207) @ 1645 ns: uvm_test_top.env.scb [SCB] PASS AND a=250 b=95  result=90 
+UVM_INFO alu_pkg.sv(207) @ 1665 ns: uvm_test_top.env.scb [SCB] PASS OR  a=242 b=132 result=246
+UVM_INFO alu_pkg.sv(207) @ 1685 ns: uvm_test_top.env.scb [SCB] PASS OR  a=254 b=136 result=254
+UVM_INFO alu_pkg.sv(207) @ 1705 ns: uvm_test_top.env.scb [SCB] PASS SUB a=234 b=31  result=203
+UVM_INFO alu_pkg.sv(207) @ 1725 ns: uvm_test_top.env.scb [SCB] PASS SUB a=174 b=240 result=446
+UVM_INFO alu_pkg.sv(207) @ 1745 ns: uvm_test_top.env.scb [SCB] PASS OR  a=253 b=133 result=253
+UVM_INFO alu_pkg.sv(207) @ 1765 ns: uvm_test_top.env.scb [SCB] PASS ADD a=135 b=23  result=158
+UVM_INFO alu_pkg.sv(207) @ 1785 ns: uvm_test_top.env.scb [SCB] PASS SUB a=49  b=130 result=431
+UVM_INFO alu_pkg.sv(207) @ 1805 ns: uvm_test_top.env.scb [SCB] PASS AND a=247 b=187 result=179
+UVM_INFO alu_pkg.sv(207) @ 1825 ns: uvm_test_top.env.scb [SCB] PASS OR  a=191 b=73  result=255
+UVM_INFO alu_pkg.sv(207) @ 1845 ns: uvm_test_top.env.scb [SCB] PASS ADD a=122 b=30  result=152
+UVM_INFO alu_pkg.sv(207) @ 1865 ns: uvm_test_top.env.scb [SCB] PASS ADD a=97  b=219 result=316
+UVM_INFO alu_pkg.sv(207) @ 1885 ns: uvm_test_top.env.scb [SCB] PASS AND a=72  b=224 result=64 
+UVM_INFO alu_pkg.sv(207) @ 1905 ns: uvm_test_top.env.scb [SCB] PASS SUB a=226 b=161 result=65 
+UVM_INFO alu_pkg.sv(207) @ 1925 ns: uvm_test_top.env.scb [SCB] PASS SUB a=236 b=51  result=185
+UVM_INFO alu_pkg.sv(207) @ 1945 ns: uvm_test_top.env.scb [SCB] PASS ADD a=165 b=255 result=420
+UVM_INFO alu_pkg.sv(207) @ 1965 ns: uvm_test_top.env.scb [SCB] PASS AND a=117 b=3   result=1  
+UVM_INFO alu_pkg.sv(207) @ 1985 ns: uvm_test_top.env.scb [SCB] PASS SUB a=69  b=43  result=26 
+UVM_INFO alu_pkg.sv(207) @ 2005 ns: uvm_test_top.env.scb [SCB] PASS AND a=156 b=236 result=140
+UVM_INFO alu_pkg.sv(207) @ 2025 ns: uvm_test_top.env.scb [SCB] PASS OR  a=191 b=88  result=255
+UVM_INFO alu_pkg.sv(207) @ 2045 ns: uvm_test_top.env.scb [SCB] PASS ADD a=0   b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2065 ns: uvm_test_top.env.scb [SCB] PASS SUB a=0   b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2085 ns: uvm_test_top.env.scb [SCB] PASS AND a=0   b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2105 ns: uvm_test_top.env.scb [SCB] PASS OR  a=0   b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2125 ns: uvm_test_top.env.scb [SCB] PASS ADD a=0   b=1   result=1  
+UVM_INFO alu_pkg.sv(207) @ 2145 ns: uvm_test_top.env.scb [SCB] PASS SUB a=0   b=1   result=511
+UVM_INFO alu_pkg.sv(207) @ 2165 ns: uvm_test_top.env.scb [SCB] PASS AND a=0   b=1   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2185 ns: uvm_test_top.env.scb [SCB] PASS OR  a=0   b=1   result=1  
+UVM_INFO alu_pkg.sv(207) @ 2205 ns: uvm_test_top.env.scb [SCB] PASS ADD a=0   b=254 result=254
+UVM_INFO alu_pkg.sv(207) @ 2225 ns: uvm_test_top.env.scb [SCB] PASS SUB a=0   b=254 result=258
+UVM_INFO alu_pkg.sv(207) @ 2245 ns: uvm_test_top.env.scb [SCB] PASS AND a=0   b=254 result=0  
+UVM_INFO alu_pkg.sv(207) @ 2265 ns: uvm_test_top.env.scb [SCB] PASS OR  a=0   b=254 result=254
+UVM_INFO alu_pkg.sv(207) @ 2285 ns: uvm_test_top.env.scb [SCB] PASS ADD a=0   b=255 result=255
+UVM_INFO alu_pkg.sv(207) @ 2305 ns: uvm_test_top.env.scb [SCB] PASS SUB a=0   b=255 result=257
+UVM_INFO alu_pkg.sv(207) @ 2325 ns: uvm_test_top.env.scb [SCB] PASS AND a=0   b=255 result=0  
+UVM_INFO alu_pkg.sv(207) @ 2345 ns: uvm_test_top.env.scb [SCB] PASS OR  a=0   b=255 result=255
+UVM_INFO alu_pkg.sv(207) @ 2365 ns: uvm_test_top.env.scb [SCB] PASS ADD a=1   b=0   result=1  
+UVM_INFO alu_pkg.sv(207) @ 2385 ns: uvm_test_top.env.scb [SCB] PASS SUB a=1   b=0   result=1  
+UVM_INFO alu_pkg.sv(207) @ 2405 ns: uvm_test_top.env.scb [SCB] PASS AND a=1   b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2425 ns: uvm_test_top.env.scb [SCB] PASS OR  a=1   b=0   result=1  
+UVM_INFO alu_pkg.sv(207) @ 2445 ns: uvm_test_top.env.scb [SCB] PASS ADD a=1   b=1   result=2  
+UVM_INFO alu_pkg.sv(207) @ 2465 ns: uvm_test_top.env.scb [SCB] PASS SUB a=1   b=1   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2485 ns: uvm_test_top.env.scb [SCB] PASS AND a=1   b=1   result=1  
+UVM_INFO alu_pkg.sv(207) @ 2505 ns: uvm_test_top.env.scb [SCB] PASS OR  a=1   b=1   result=1  
+UVM_INFO alu_pkg.sv(207) @ 2525 ns: uvm_test_top.env.scb [SCB] PASS ADD a=1   b=254 result=255
+UVM_INFO alu_pkg.sv(207) @ 2545 ns: uvm_test_top.env.scb [SCB] PASS SUB a=1   b=254 result=259
+UVM_INFO alu_pkg.sv(207) @ 2565 ns: uvm_test_top.env.scb [SCB] PASS AND a=1   b=254 result=0  
+UVM_INFO alu_pkg.sv(207) @ 2585 ns: uvm_test_top.env.scb [SCB] PASS OR  a=1   b=254 result=255
+UVM_INFO alu_pkg.sv(207) @ 2605 ns: uvm_test_top.env.scb [SCB] PASS ADD a=1   b=255 result=256
+UVM_INFO alu_pkg.sv(207) @ 2625 ns: uvm_test_top.env.scb [SCB] PASS SUB a=1   b=255 result=258
+UVM_INFO alu_pkg.sv(207) @ 2645 ns: uvm_test_top.env.scb [SCB] PASS AND a=1   b=255 result=1  
+UVM_INFO alu_pkg.sv(207) @ 2665 ns: uvm_test_top.env.scb [SCB] PASS OR  a=1   b=255 result=255
+UVM_INFO alu_pkg.sv(207) @ 2685 ns: uvm_test_top.env.scb [SCB] PASS ADD a=254 b=0   result=254
+UVM_INFO alu_pkg.sv(207) @ 2705 ns: uvm_test_top.env.scb [SCB] PASS SUB a=254 b=0   result=254
+UVM_INFO alu_pkg.sv(207) @ 2725 ns: uvm_test_top.env.scb [SCB] PASS AND a=254 b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2745 ns: uvm_test_top.env.scb [SCB] PASS OR  a=254 b=0   result=254
+UVM_INFO alu_pkg.sv(207) @ 2765 ns: uvm_test_top.env.scb [SCB] PASS ADD a=254 b=1   result=255
+UVM_INFO alu_pkg.sv(207) @ 2785 ns: uvm_test_top.env.scb [SCB] PASS SUB a=254 b=1   result=253
+UVM_INFO alu_pkg.sv(207) @ 2805 ns: uvm_test_top.env.scb [SCB] PASS AND a=254 b=1   result=0  
+UVM_INFO alu_pkg.sv(207) @ 2825 ns: uvm_test_top.env.scb [SCB] PASS OR  a=254 b=1   result=255
+UVM_INFO alu_pkg.sv(207) @ 2845 ns: uvm_test_top.env.scb [SCB] PASS ADD a=254 b=254 result=508
+UVM_INFO alu_pkg.sv(207) @ 2865 ns: uvm_test_top.env.scb [SCB] PASS SUB a=254 b=254 result=0  
+UVM_INFO alu_pkg.sv(207) @ 2885 ns: uvm_test_top.env.scb [SCB] PASS AND a=254 b=254 result=254
+UVM_INFO alu_pkg.sv(207) @ 2905 ns: uvm_test_top.env.scb [SCB] PASS OR  a=254 b=254 result=254
+UVM_INFO alu_pkg.sv(207) @ 2925 ns: uvm_test_top.env.scb [SCB] PASS ADD a=254 b=255 result=509
+UVM_INFO alu_pkg.sv(207) @ 2945 ns: uvm_test_top.env.scb [SCB] PASS SUB a=254 b=255 result=511
+UVM_INFO alu_pkg.sv(207) @ 2965 ns: uvm_test_top.env.scb [SCB] PASS AND a=254 b=255 result=254
+UVM_INFO alu_pkg.sv(207) @ 2985 ns: uvm_test_top.env.scb [SCB] PASS OR  a=254 b=255 result=255
+UVM_INFO alu_pkg.sv(207) @ 3005 ns: uvm_test_top.env.scb [SCB] PASS ADD a=255 b=0   result=255
+UVM_INFO alu_pkg.sv(207) @ 3025 ns: uvm_test_top.env.scb [SCB] PASS SUB a=255 b=0   result=255
+UVM_INFO alu_pkg.sv(207) @ 3045 ns: uvm_test_top.env.scb [SCB] PASS AND a=255 b=0   result=0  
+UVM_INFO alu_pkg.sv(207) @ 3065 ns: uvm_test_top.env.scb [SCB] PASS OR  a=255 b=0   result=255
+UVM_INFO alu_pkg.sv(207) @ 3085 ns: uvm_test_top.env.scb [SCB] PASS ADD a=255 b=1   result=256
+UVM_INFO alu_pkg.sv(207) @ 3105 ns: uvm_test_top.env.scb [SCB] PASS SUB a=255 b=1   result=254
+UVM_INFO alu_pkg.sv(207) @ 3125 ns: uvm_test_top.env.scb [SCB] PASS AND a=255 b=1   result=1  
+UVM_INFO alu_pkg.sv(207) @ 3145 ns: uvm_test_top.env.scb [SCB] PASS OR  a=255 b=1   result=255
+UVM_INFO alu_pkg.sv(207) @ 3165 ns: uvm_test_top.env.scb [SCB] PASS ADD a=255 b=254 result=509
+UVM_INFO alu_pkg.sv(207) @ 3185 ns: uvm_test_top.env.scb [SCB] PASS SUB a=255 b=254 result=1  
+UVM_INFO alu_pkg.sv(207) @ 3205 ns: uvm_test_top.env.scb [SCB] PASS AND a=255 b=254 result=254
+UVM_INFO alu_pkg.sv(207) @ 3225 ns: uvm_test_top.env.scb [SCB] PASS OR  a=255 b=254 result=255
+UVM_INFO alu_pkg.sv(207) @ 3245 ns: uvm_test_top.env.scb [SCB] PASS ADD a=255 b=255 result=510
+UVM_INFO alu_pkg.sv(207) @ 3265 ns: uvm_test_top.env.scb [SCB] PASS SUB a=255 b=255 result=0  
+UVM_INFO alu_pkg.sv(207) @ 3285 ns: uvm_test_top.env.scb [SCB] PASS AND a=255 b=255 result=255
+UVM_INFO alu_pkg.sv(207) @ 3305 ns: uvm_test_top.env.scb [SCB] PASS OR  a=255 b=255 result=255
+UVM_INFO alu_pkg.sv(277) @ 3345 ns: uvm_test_top.env.cov [COV] coverage 100.0%  (cp_op=100.0% cp_a=100.0% cp_b=100.0% op_x_a=100.0%) missing_op_x_a=[none]
+UVM_INFO alu_pkg.sv(216) @ 3345 ns: uvm_test_top.env.scb [SCB] 164 checked: 164 passed, 0 failed
+UVM_INFO alu_pkg.sv(338) @ 3345 ns: uvm_test_top [RESULT] *** TEST PASSED ***
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 3345 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  169
+UVM_WARNING :   26
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     1
+[RESULT]     1
+[RNTST]     1
+[SCB]   165
+[UVM/COMP/NAME]    26
+[UVMTOP]     1
+
+- C:/uvm-verilator/src\base\uvm_root.svh:585: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 3us; walltime 0.577 s; speed 5.795 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 15 MB

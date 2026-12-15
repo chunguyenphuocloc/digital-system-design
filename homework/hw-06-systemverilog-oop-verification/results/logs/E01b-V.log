@@ -1,0 +1,7 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/01b_four_state_x$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb.sv && ./obj_dir_tb/Vtb
+%Error-UNSUPPORTED: tb.sv:22:43: Unsupported tristate construct: EQ
+                               : ... note: In instance 'tb'
+   22 |     $display("(l4 ==  4'b10xz) = %b", (l4 ==  4'b10xz));
+      |                                           ^~
+                    ... For error description see https://verilator.org/warn/UNSUPPORTED?v=5.055
+%Error: Exiting due to 1 error(s)

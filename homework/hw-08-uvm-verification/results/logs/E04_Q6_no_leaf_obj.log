@@ -1,0 +1,55 @@
+$ ./obj_dir_tb/Vtb +UVM_NO_RELNOTES +NO_LEAF_OBJ
+UVM_INFO @ 0 ns: reporter [RNTST] Running test phase_test...
+UVM_INFO tb.sv(83) @ 0 ns: uvm_test_top [PHASE] build   (top-down)
+UVM_INFO tb.sv(59) @ 0 ns: uvm_test_top.e [PHASE] build   (top-down)
+UVM_INFO tb.sv(38) @ 0 ns: uvm_test_top.e.agt [PHASE] build   (top-down)
+UVM_INFO tb.sv(11) @ 0 ns: uvm_test_top.e.agt.drv [PHASE] build   (top-down)
+UVM_INFO tb.sv(11) @ 0 ns: uvm_test_top.e.agt.mon [PHASE] build   (top-down)
+UVM_INFO tb.sv(15) @ 0 ns: uvm_test_top.e.agt.drv [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(15) @ 0 ns: uvm_test_top.e.agt.mon [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(44) @ 0 ns: uvm_test_top.e.agt [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(64) @ 0 ns: uvm_test_top.e [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(88) @ 0 ns: uvm_test_top [PHASE] connect (bottom-up)
+UVM_INFO tb.sv(67) @ 0 ns: uvm_test_top.e [PHASE] end_of_elaboration
+UVM_INFO C:/uvm-verilator/src\base\uvm_root.svh(640) @ 0 ns: reporter [UVMTOP] UVM testbench topology:
+---------------------------------------
+Name            Type        Size  Value
+---------------------------------------
+<unnamed>       uvm_root    -     @61  
+  uvm_test_top  phase_test  -     @110 
+    e           env         -     @157 
+      agt       agent       -     @169 
+        drv     leaf        -     @182 
+        mon     leaf        -     @191 
+---------------------------------------
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "uvm_test_top" of the component "uvm_test_top" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "e" of the component "uvm_test_top.e" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "agt" of the component "uvm_test_top.e.agt" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "drv" of the component "uvm_test_top.e.agt.drv" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "mon" of the component "uvm_test_top.e.agt.mon" violates the uvm component name constraints
+UVM_INFO tb.sv(20) @ 0 ns: uvm_test_top.e.agt.drv [PHASE] run     starts (all run_phase tasks run in parallel)
+UVM_INFO tb.sv(20) @ 0 ns: uvm_test_top.e.agt.mon [PHASE] run     starts (all run_phase tasks run in parallel)
+UVM_INFO tb.sv(26) @ 0 ns: uvm_test_top.e.agt.drv [PHASE] report
+UVM_INFO tb.sv(26) @ 0 ns: uvm_test_top.e.agt.mon [PHASE] report
+UVM_INFO tb.sv(47) @ 0 ns: uvm_test_top.e.agt [PHASE] report
+UVM_INFO tb.sv(71) @ 0 ns: uvm_test_top.e [PHASE] report
+UVM_INFO tb.sv(91) @ 0 ns: uvm_test_top [PHASE] report
+UVM_INFO tb.sv(94) @ 0 ns: uvm_test_top [PHASE] final
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 0 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   21
+UVM_WARNING :    5
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PHASE]    19
+[RNTST]     1
+[UVM/COMP/NAME]     5
+[UVMTOP]     1
+
+- C:/uvm-verilator/src\base\uvm_root.svh:585: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.009 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 12 MB

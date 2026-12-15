@@ -1,0 +1,48 @@
+{
+ "C3_bcd_ge5": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "ok   d=0 (0000) -> y=0\nok   d=1 (0001) -> y=0\nok   d=2 (0010) -> y=0\nok   d=3 (0011) -> y=0\nok   d=4 (0100) -> y=0\nok   d=5 (0101) -> y=1\nok   d=6 (0110) -> y=1\nok   d=7 (0111) -> y=1\nok   d=8 (1000) -> y=1\nok   d=9 (1001) -> y=1\nPASS tb_bcd_ge5 (10/10 BCD digits verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partC/tb_bcd_ge5.v:23: $finish called at 100000 (1ps)"
+ },
+ "D6_mux8to1": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "PASS tb_mux8to1 (2048/2048 input combinations verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partD/tb_mux8to1.v:23: $finish called at 2048000 (1ps)"
+ },
+ "D7_cmp4_sub": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "PASS tb_cmp4_sub (256/256 unsigned pairs verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partD/tb_cmp4_sub.v:23: $finish called at 256000 (1ps)"
+ },
+ "E4_mod60_cnt": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "VCD info: dumpfile tb_mod60_cnt.vcd opened for output.\nPASS tb_mod60_cnt (130 cycles, >2 full periods + stall verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partE/tb_mod60_cnt.v:33: $finish called at 1306000 (1ps)"
+ },
+ "F2_seq1010": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "VCD info: dumpfile tb_seq1010_fsm.vcd opened for output.\nPASS tb_seq1010_fsm (506 bits verified; Mealy hits=41, Moore hits=41)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partF/tb_seq1010_fsm.v:54: $finish called at 5066000 (1ps)"
+ },
+ "F4_traffic": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "VCD info: dumpfile tb_traffic_fsm.vcd opened for output.\ncyc= 0 state=0 ta=0 tb=0 -> LA=00 LB=10\ncyc= 1 state=1 ta=0 tb=0 -> LA=00 LB=10\ncyc= 2 state=2 ta=0 tb=0 -> LA=00 LB=10\ncyc= 3 state=3 ta=0 tb=0 -> LA=01 LB=10\ncyc= 4 state=4 ta=0 tb=0 -> LA=10 LB=00\ncyc= 5 state=5 ta=0 tb=0 -> LA=10 LB=01\ncyc= 6 state=0 ta=0 tb=0 -> LA=00 LB=10\ncyc= 7 state=1 ta=0 tb=0 -> LA=00 LB=10\ncyc= 8 state=2 ta=0 tb=0 -> LA=00 LB=10\ncyc= 9 state=3 ta=0 tb=0 -> LA=01 LB=10\ncyc=10 state=4 ta=0 tb=0 -> LA=10 LB=00\ncyc=11 state=5 ta=0 tb=0 -> LA=10 LB=01\ncyc=12 state=0 ta=0 tb=0 -> LA=00 LB=10\ncyc=13 state=1 ta=0 tb=0 -> LA=00 LB=10\nPASS tb_traffic_fsm (TA=0 always -> LA green >= 3 cycles verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partF/tb_traffic_fsm.v:35: $finish called at 145000 (1ps)"
+ },
+ "I1_dec2to4": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "ok   vec 0: en=0 a=00 -> y=0000\nok   vec 1: en=0 a=01 -> y=0000\nok   vec 2: en=0 a=10 -> y=0000\nok   vec 3: en=0 a=11 -> y=0000\nok   vec 4: en=1 a=00 -> y=0001\nok   vec 5: en=1 a=01 -> y=0010\nok   vec 6: en=1 a=10 -> y=0100\nok   vec 7: en=1 a=11 -> y=1000\nPASS tb_dec2to4_tv (8/8 test vectors verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partI/tb_dec2to4_tv.v:27: $finish called at 80000 (1ps)"
+ },
+ "I2_bcd_seq": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "Weak TB (8 cycles) on BUGGY BCD counter: 0 errors (BUG MISSED!)\nImproved TB (25 cycles) on BUGGY BCD counter: 15 errors (BUG CAUGHT!)\nImproved TB (25 cycles) on FIXED BCD counter: 0 errors\nPASS tb_bcd_seq (demonstrated weak miss + improved catch)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partI/tb_bcd_seq.v:40: $finish called at 345000 (1ps)"
+ },
+ "J3_gcd6": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "VCD info: dumpfile tb_gcd6.vcd opened for output.\nPASS tb_gcd6 (3969/3969 pairs 1..63 verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partJ/tb_gcd6.v:51: $finish called at 557940000 (1ps)"
+ },
+ "K_combo_lock": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)",
+  "sim": "VCD info: dumpfile tb_combo_lock.vcd opened for output.\nok   Case 1: Correct code 2026 -> OPEN (disp=0PEn)\nok   Case 2: Key press while OPEN -> re-locked\nok   Case 3: Reset during entry cleanly cleared partial digits\nok   Case 4: 1 wrong code -> err_cnt=1, disp=Er-1 (cea1)\nok   Case 5: 3 wrong codes -> ALARM blinking, ignored keys, reset exited cleanly\nPASS tb_combo_lock (all 5 required test scenarios verified)\nD:\\Study\\Digital Signal Design\\Homework\\HW 9\\HW9_EEEEIU22029_code\\partK/tb_combo_lock.v:97: $finish called at 686000 (1ps)"
+ },
+ "H1_buggy_fixed": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)"
+ },
+ "K_top_de10": {
+  "lint": "0 warnings (iverilog -g2005 -Wall clean)"
+ }
+}

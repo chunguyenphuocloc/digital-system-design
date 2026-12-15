@@ -1,0 +1,28 @@
+$ ./obj_dir_tb/Vtb +UVM_NO_RELNOTES +OMIT_RESULT_CMP
+UVM_INFO @ 0 ns: reporter [RNTST] Running test item_test...
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "uvm_test_top" of the component "uvm_test_top" violates the uvm component name constraints
+UVM_INFO tb.sv(54) @ 0 ns: uvm_test_top [ITEM] OR  a=81  b=118 result=0  
+UVM_INFO tb.sv(54) @ 0 ns: uvm_test_top [ITEM] AND a=213 b=200 result=0  
+UVM_INFO tb.sv(54) @ 0 ns: uvm_test_top [ITEM] AND a=213 b=196 result=0  
+UVM_INFO tb.sv(58) @ 0 ns: uvm_test_top [ITEM] constrained: SUB a=10  b=1   result=0  
+UVM_INFO tb.sv(61) @ 0 ns: uvm_test_top [CMP] t2.compare(t1) after clone = 1
+UVM_INFO tb.sv(64) @ 0 ns: uvm_test_top [CMP] after t2.result=5: t1=(SUB a=10  b=1   result=0  ) t2=(SUB a=10  b=1   result=5  )
+UVM_INFO tb.sv(69) @ 0 ns: uvm_test_top [CMP] t2.compare(t1) after edit  = 1
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 0 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    8
+UVM_WARNING :    1
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[CMP]     3
+[ITEM]     4
+[RNTST]     1
+[UVM/COMP/NAME]     1
+
+- C:/uvm-verilator/src\base\uvm_root.svh:585: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.326 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 12 MB

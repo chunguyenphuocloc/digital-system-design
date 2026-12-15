@@ -1,0 +1,23 @@
+$ ./obj_dir_tb/Vtb +UVM_NO_RELNOTES
+UVM_INFO @ 0 ns: reporter [RNTST] Running test hello_test...
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "uvm_test_top" of the component "uvm_test_top" violates the uvm component name constraints
+UVM_INFO tb.sv(15) @ 0 ns: uvm_test_top [HELLO] Hello UVM world!
+UVM_INFO tb.sv(17) @ 10 ns: uvm_test_top [HELLO] time is now 10 ns
+UVM_WARNING tb.sv(24) @ 10 ns: uvm_test_top [HELLO] a warning is counted in the report
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 10 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    3
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[HELLO]     3
+[RNTST]     1
+[UVM/COMP/NAME]     1
+
+- C:/uvm-verilator/src\base\uvm_root.svh:585: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 10ns; walltime 0.016 s; speed 636.890 ns/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 10 MB

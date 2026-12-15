@@ -1,0 +1,15 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/11_layered_tb_alu$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb_top +define+BUG alu_if.sv alu_pkg.sv alu.sv tb_top.sv && ./obj_dir_tb_top/Vtb_top +NUM=300
+=== Example 11: Layered ALU Testbench (NUM=300) ===
+  MISMATCH t=2345 | ADD a=255 b=123 | DUT gave 123, expected 378
+  MISMATCH t=3345 | ADD a=255 b=57  | DUT gave 57, expected 312
+  MISMATCH t=5465 | ADD a=255 b=184 | DUT gave 184, expected 439
+----------------------------------------------------------------
+ ALU Scoreboard Report (Chu Nguyen Phuoc Loc - EEEEIU22029)
+   checked=300  passed=297  failed=3  pending=0
+   coverage: total=100.0%  op=100.0%  a=100.0%  b=100.0%  op_x_a=100.0%
+   TEST FAILED
+----------------------------------------------------------------
+- tb_top.sv:28: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 6us; walltime 1.732 s; speed 3.490 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 6 MB

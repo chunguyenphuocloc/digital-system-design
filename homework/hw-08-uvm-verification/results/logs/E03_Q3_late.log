@@ -1,0 +1,60 @@
+$ ./obj_dir_tb/Vtb +UVM_NO_RELNOTES +UVM_TESTNAME=error_test +LATE_OVERRIDE
+UVM_INFO @ 0 ns: reporter [RNTST] Running test error_test...
+UVM_INFO C:/uvm-verilator/src\base\uvm_factory.svh(1875) @ 0 ns: reporter [UVM/FACTORY/PRINT] 
+#### Factory Configuration (*)
+
+No instance overrides are registered with this factory
+
+Type Overrides:
+
+  Requested Type  Override Type
+  --------------  -------------
+  base_driver     error_driver
+
+All types registered with the factory: 118 total
+  Type Name
+  ---------
+  base_driver
+  error_driver
+  error_test
+  my_env
+  normal_test
+(*) Types with no associated type name will be printed as <unknown>
+
+####
+
+
+UVM_INFO C:/uvm-verilator/src\base\uvm_root.svh(640) @ 0 ns: reporter [UVMTOP] UVM testbench topology:
+-----------------------------------------
+Name            Type          Size  Value
+-----------------------------------------
+<unnamed>       uvm_root      -     @61  
+  uvm_test_top  error_test    -     @110 
+    env         my_env        -     @155 
+      drv       error_driver  -     @165 
+-----------------------------------------
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "uvm_test_top" of the component "uvm_test_top" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "env" of the component "uvm_test_top.env" violates the uvm component name constraints
+UVM_WARNING C:/uvm-verilator/src\base\uvm_traversal.svh(274) @ 0 ns: reporter [UVM/COMP/NAME] the name "drv" of the component "uvm_test_top.env.drv" violates the uvm component name constraints
+UVM_INFO tb.sv(10) @ 0 ns: uvm_test_top.env.drv [error_driver] driving item 1 normally
+UVM_INFO tb.sv(21) @ 0 ns: uvm_test_top.env.drv [error_driver] item 2: INJECTING a parity error
+UVM_INFO tb.sv(10) @ 0 ns: uvm_test_top.env.drv [error_driver] driving item 3 normally
+UVM_INFO C:/uvm-verilator/src\base\uvm_report_server.svh(864) @ 0 ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    6
+UVM_WARNING :    3
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[UVM/COMP/NAME]     3
+[UVM/FACTORY/PRINT]     1
+[UVMTOP]     1
+[error_driver]     3
+
+- C:/uvm-verilator/src\base\uvm_root.svh:585: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 0s; walltime 0.008 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 12 MB

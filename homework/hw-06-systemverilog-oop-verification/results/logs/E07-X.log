@@ -1,0 +1,10 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:15] ~/10A_sv_oop/07_static_param_classes$ verilator --binary --timing --assert -Wno-fatal -Wno-lint -Wno-style --top-module tb tb_exp.sv && ./obj_dir_tb/Vtb
+%Error-ENCAPSULATED: tb_exp.sv:66:10: 'balance' is hidden as 'local' within this context (IEEE 1800-2023 8.18)
+                                    : ... note: In instance 'tb'
+   66 |     acc1.balance = 1000;   
+      |          ^~~~~~~
+                     tb_exp.sv:66:10: ... Location of definition
+    5 |     local     int    balance;
+      |                      ^~~~~~~
+                     ... For error description see https://verilator.org/warn/ENCAPSULATED?v=5.055
+%Error: Exiting due to 1 error(s)

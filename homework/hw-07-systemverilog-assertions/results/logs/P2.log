@@ -1,0 +1,8 @@
+[ChuNguyenPhuocLoc@EEEEIU22029 2026-12-02 14:50] ~/10B_sva/F1_practice_P1_to_P6$ verilator --binary --timing --assert --coverage-user --top-module tb p2_ack_needs_past_req.sv && ./obj_dir_tb/Vtb +verilator+error+limit+1000
+=== F1 P2: ack |-> $past(req) ===
+  cycle  5: P2_ACK PASS (cover hit)
+  cycle  8: P2_ACK FAIL (ack=1 without $past(req))
+- p2_ack_needs_past_req.sv:19: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 80ns; walltime 0.012 s; speed 6.646 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB
